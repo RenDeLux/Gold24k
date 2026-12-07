@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-07T08:03:48.988Z",
+ "updated": "2026-12-07T21:50:57.412Z",
  "items": [
+  {
+   "id": "2026-12-07-tokyo",
+   "date": "2026-12-07",
+   "session": "tokyo",
+   "code": "TYO",
+   "name": "Tokyo",
+   "end": "2026-12-07T09:00:00.000Z",
+   "pct": 0.056,
+   "close": 3772.59,
+   "title": {
+    "id": "Emas Stagnan di Sesi Tokyo",
+    "en": "Gold Little Changed in Tokyo Session"
+   },
+   "lede": {
+    "id": "Harga emas spot relatif stagnan selama sesi Tokyo, ditutup di US$3.772,59 per troy ons dibandingkan US$3.770,46 saat pembukaan (07.00–16.00 WIB).",
+    "en": "Spot gold was little changed during the Tokyo session, ending at $3,772.59 an ounce versus $3,770.46 at the open (07:00–16:00 WIB)."
+   },
+   "generated": "2026-12-07T21:50:57.412Z"
+  },
   {
    "id": "2026-11-30-tokyo",
    "date": "2026-11-30",
