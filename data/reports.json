@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-14T13:59:01.816Z",
+ "updated": "2026-12-15T11:25:31.746Z",
  "items": [
+  {
+   "id": "2026-12-14-london",
+   "date": "2026-12-14",
+   "session": "london",
+   "code": "LDN",
+   "name": "London",
+   "end": "2026-12-14T17:00:00.000Z",
+   "pct": 0.357,
+   "close": 3706.41,
+   "title": {
+    "id": "Emas Naik Tipis di Sesi London",
+    "en": "Gold Edges Higher in London Session"
+   },
+   "lede": {
+    "id": "Harga emas spot naik 0,36% selama sesi London, dari US$3.693,24 menjadi US$3.706,41 per troy ons antara pukul 15.00 dan 00.00 WIB.",
+    "en": "Spot gold rose 0.36% during the London session, climbing from $3,693.24 to $3,706.41 an ounce between 15:00 and 00:00 WIB."
+   },
+   "generated": "2026-12-15T11:25:31.746Z"
+  },
   {
    "id": "2026-12-07-tokyo",
    "date": "2026-12-07",
