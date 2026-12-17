@@ -1,255 +1,741 @@
 {
- "updated": "2026-12-16T23:25:47.494Z",
+ "updated": "2026-12-17T05:48:22.211Z",
  "items": [
   {
-   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
-   "published": "2026-12-16T23:24:35.000Z",
-   "cat": "tarif",
-   "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "EUR/USD Has No Bottom in Sight and Gold May Be Heading to $3,200",
-   "source": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS25tdFJBUEpQNjhrSFJOUEQweTF2cDNLX3Z1OEpNR0JIUTJ1dDloRl8xdWFpdl9TZ09fMFh4bEZnRWlnY2U0Yi1IV1c0V2xYd050VlltdE9WUUdDdjFvMnZNYVFOaGlMTHpUNllWbS1JbVluSV9xaDA0czlUMno1RzM0M01oTmRDTFhyMmRTckJxTzlJS1RVVWpRRFNuYjFsdEt3TGZfdXR3RTlpU1hxU0Zscw?oc=5",
-   "published": "2026-12-16T23:19:16.000Z",
-   "cat": "emas",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Trump Kembali Klaim Greenland Milik AS, Sebut Wilayah Itu Sudah Dikuasai Selamanya",
-   "source": "Warta Ekonomi",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODd0dFg2b2cxU0dWc3VicGJBZWNFaHRQTVMyYjVBRDhtaC1Ic2JkXzhsV1ZrREgxMGVJZ3dCdjFYUXc0ek5WMnpHUUhocG1lOXkzV0R1SEpjM1VxZGozcjBtUjdURkRncnhZYXRNVElOWUo1YjI4Z05FZ3M2X3ZLZzEzNldmaGNUMXVHaHJWREdYaTNCWC1MbEQ5LW1oX095SEhPOEJEbEc5M05WXzBENWxoc2RwNjNtckt30gHAAUFVX3lxTE5yRmsyLW9obU1GNU4wLW1aWldzNkVoMnBYbGswVUdmVnMtdFV0UTZreGs0MC1tazFqcTVVNmV1WEloVVlXT1F1U2NDaVY3MHByNW9EbUxLdURFWjFYbFlVMFVqYi03ZEo3RWlKbE5xWkxxVFVxQy1uems3V04zd1VnbERKcG0tWlgwYVk4TU5ucVk4aGJKNGtRTU9DbHhBN3hPcE03QkdNQzZkd1dGMXM2VndYdlM0VmZsUW9yTVBhbw?oc=5",
-   "published": "2026-12-16T23:19:00.000Z",
-   "cat": "tarif",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Zelensky Siap Mundur Jika Rusia Akhiri Perang Ukraina",
-   "source": "شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tUWYyalpsZDg3U1hqeE5WUFA0WGY0dGQ1dzQ4R21Xel9ZMm9uV0U3NW56clQ1WVN1b2UwVFAzWGY4UkpXZG02Y1p1UXc1UlVFZjhF?oc=5",
-   "published": "2026-12-16T23:12:33.000Z",
-   "cat": "perang",
-   "lang": "id",
-   "impact": 1
-  },
-  {
-   "title": "Bursa Saham Eropa Melemah Lima Hari Beruntun di Tengah Isu AI dan Inflasi AS",
-   "source": "stockwatch.id",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2FWY1BkWHZiNFZvcXFfNmRYSF8yUW9BcmRXX0N3b09fXzJ6T2QwTmhpalY0SzQ5QkphNlYwcnV0cjlaRUw0ZE5nc2VLckcwNU83SzF2aV9Fb0FUM3dkMXNfRm9DTDVNZm93T0RYOGh0VmlXVXpLNU10MWxCSnpMbXMycFE4UnJlRU5NWDkwbHl1RmV0c0JhRnlqV2QyMUZT?oc=5",
-   "published": "2026-12-16T23:12:29.000Z",
-   "cat": "krisis",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "KTT G20, Vance, Rubio & Menlu Rusia Mesra, Sekutu AS Meradang",
-   "source": "RM.ID",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNGpOb1h5X1A4dF9mNjlNWjlESHJidTQzYTM1d3hkV1lwbVdqVDhaUDJFeHp3SDdXSFdMeVR1VFRnV0hSdldvbkVaRGk1cGY5MnpuNkEtckozYWRwVmprY0VrcEZIX0ZvQzZ3ME9LVklqdHc4SHVMLTdjeEJUYjYxSEVwTVJkUm1tdkVQSGlYYTVmUTdKZVZQamZaV3hCakF4a0ZHRWRkNmNJamtLS3ByUzd4NTdONUxXb2ZQLU9OdElseDFlaDRfcVVPdWc1UmZ0QThqWFZB?oc=5",
-   "published": "2026-12-16T23:10:00.000Z",
+   "title": "Guterres Tangkap Sinyal Perubahan Kebijakan Israel soal Gaza",
+   "source": "TIMES Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3Q4TGNtZzVDOTFGWXdmTThCNGphYW82TEV4WmxaQ3hLRkNqWUVObTJvdXVWcW0zeENWS01oVGVaZnFDdTg1ejdZSkNYcU9vdjBWLVpPY21jVG81SVNEVmRKU3JvLW5yM21VWDVFU2ZMQzdvbXJuSUJxMHI4WWk3U2pmTEVHcWM2OVBqTEQtX1NNaUVYU0NrdzZnT2R5YTY5dTRqNzJwSjg0VWlVVXBSYXV4MnJxOVQ2M0Z6eQ?oc=5",
+   "published": "2026-12-17T05:45:00.000Z",
    "cat": "perang",
    "lang": "id",
    "impact": 0
   },
   {
-   "title": "Rupiah Berpeluang Menguat Usai BI Naikkan Suku Bunga, Simak Proyeksi Kamis (17/12)",
-   "source": "kontan.co.id",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajdwWVRKNGJiQVlpLUF1aFIwWmJxcmpkTkYwREE3OW82cDBXNG83T1JYemtQUnEyaGx0d2syVy12RnZMUlN6TGtkdHlrUjlkaUNzM2V0VXgzbkJobnZwYUltNUFTcV9aOUVlMmlHaXpNNkdCWExjcTktQk5vYkdjclJQZ2hFOHdkS3Z3TDNXdTFhelUwVURDOUFqUVBFeTdXUGdtOGJqVnBNQ1R5VW9OTnlnZHXSAawBQVVfeXFMTTR5TEpvblQzOVNRM3B3dmFvdThzeC14eDBvaGwzQUlfUlFFMUMzbnZXQnV5Tm1Oc3B4RkNkc0duXzJiTk42Nk9YWXkxMHU5TGlud3oxN2x2NURYZkU5aGRDOWRIci1LVVpRWDEzUEdnZHZselBqdzJjcDAxbXlhcFJzWE95Vjk0eXc2Zy14elZJUENUVDRDR2NJWEtJZV8wT2lvdnRkZEEtQlJiVQ?oc=5",
-   "published": "2026-12-16T23:05:47.000Z",
-   "cat": "dolar",
-   "lang": "id",
-   "impact": -1
-  },
-  {
-   "title": "U.S. Dollar Index Today – Dec. 16, 2026, 6 PM ET",
-   "source": "STL.News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXUXBpdXQ2YWpWMG1wdjRORXJLR3JfWUxiblNwa3FUbVpjT0d5QjlLYUZvZ1Y2TTU0ZGxfeWxUbWxNMDVGRE9YbkxaQ1pkdlQ3ZU1mYTU5RXB3QlE1MjA0UnpTajFROUgtMlhKWmd6QVlmVWwzQmhF?oc=5",
-   "published": "2026-12-16T23:05:10.000Z",
-   "cat": "dolar",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Recap 2026: Kebijakan Tarif Dagang Trump yang Guncang Ekonomi Dunia",
-   "source": "NTVNews.id",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbG54Sm95bE1MY3ZvLW9jYmtTczVvay1VX2FtWWcwSi1ucU40WmlSTms3bE5HaHN3QTJ0R0p4MVEwSExMQTNkZWFOeWU4OXUweVRsbGE1N1Z3bjVaSndHWG0wdjNNREpXTjVKbnl6b2xZbFA1a2ptRkhoSmg1dFBYb1R4UlljdzAxbnRKbUJPdHpjXzZJV3NFay0zaXF4cWlkNm9RVVB3?oc=5",
-   "published": "2026-12-16T23:05:00.000Z",
-   "cat": "tarif",
-   "lang": "id",
-   "impact": 1
-  },
-  {
-   "title": "Serangan Israel Tewaskan 4 Pasukan Perdamaian PBB di Suriah",
-   "source": "MetroTVNews.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGJnbnFPbmhJQ0x4c2p3QWhmREZMN3RqUnRTclRCVDhzRGxsckU4eF9wQUluRXVaMzFvdWl1S3BMU3ZkakdkMC1KNGxEMjVMbzUwblN2ak5LR0MwSUQtaE00QTRGTU9qSERPTGxHam53d0ZPMGlvaWt4V1Npd212ZGdXUE8zNkFWcUk2WDlYYnVVMW9ud3Fzc2hGMlZEaE5RdlJ3?oc=5",
-   "published": "2026-12-16T23:04:19.000Z",
-   "cat": "perang",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Janji Zelensky Mundur Jika Putin Akhiri Perang",
-   "source": "detikNews",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkdPd1V3dkViOUZBazBKNWVQX2JKZ1Q1WmVlS0pEeklBMmJPc3dFeEEyX2hsVGVtNEhOM0NKM01aUjlkdUVtUlhybGVjbDZIMmNicVhHRDU2U1ZlWkVURmZRSG1OT1A4Zm5BX2dRR0RnMGtaVWZsTzB4eFRxbllkeGIzUk1sM2RtNVBlRjFEQkRjS3ZHS0ZkTNIBngFBVV95cUxPdHpWSzNmVDBHa25OZXplT0E3SWNPZGZKVjFLcjBmbjhxT2F5ZC1MQVk0QlpiaXZtRUM2MWI2MXVieUNQeWt1WnY3U0EyVVBYR3NDZUl3WVhCTVB3MmxQUG1WdWJ0SndyeGY1TGFzeVhrakh2SmY1RUxDQUNmNjlMSW1GUjJ0WTBpcXFVR1dWcmdXOG1yTlh1dWduT3hSZw?oc=5",
-   "published": "2026-12-16T23:01:01.000Z",
-   "cat": "perang",
-   "lang": "id",
-   "impact": 1
-  },
-  {
-   "title": "Suku Bunga Tinggi Bayangi Emiten Properti, Saham Mana yang Masih Menarik?",
-   "source": "kontan.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM09pREE2UUVnaXhSbzI1ZjVnR1ZZZEtlYTdEVGI4LTMwUWcxcGxIeHdkOW81VGYxQjNGT2c0XzQ2MGQxaG56bklwSEY1cU9fMHVUdUtRMnpwUERrMHlfUmExUU5TMXpyOEM3RUx3Mk1YdnE5R0VXSk1CZVVEbXFRb1V4WmdzNUV2amNzOGIxRzZKa1BMb3IwQjNTS3I3Ml9vQW9ucEZVcHBiclXSAaMBQVVfeXFMTWR4UmtJeS1TS0h2aTlkZHVNMmlaZGpvLWJrN1czdXFZXzdiMzAtSUR0YTZ4RF9CaDJMOW5HTlEzRk5sbm1PYWJhM2RJVnpDN1FmSWtjM2d3bnRYZmZDTVJydnZ0X2l3aWpxTG9uMnZYTGZtMzBPRkxuSko1TEtmX0hHV1JsUEkwaklubUdhWUZ5YVNMbFJ1aFlITDF0MkQ2Qy1SQQ?oc=5",
-   "published": "2026-12-16T23:00:03.000Z",
-   "cat": "fed",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Robert Gottlieb: Emas tetap jadi pilihan diversifikasi portofolio",
-   "source": "IDNFinancials",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcmNCZUxTYXRVa1NjVGJodW1sREg1RlVoU1NLVUc4VlRSSHN5WXV6cHdOUjZuNTBEUndvUzVfQXpsN2doVU9wZ2l6TlhTZUZKd0wtUVhfb3lwOUt1T3ZEWW8xNDRZc3FzdENFZno3VEFxZkxyUG1ic0RkX2JER0dieXRzb3BnNWNIZ1lEZW9QRUk2OFJYOVRjYmM0QjJ5bzhJYUIza0FDSmpnd1k3?oc=5",
-   "published": "2026-12-16T23:00:00.000Z",
-   "cat": "fed",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Harga Emas Turun 1% di Tengah Dolar AS yang Perkasa",
-   "source": "Bloomberg Technoz",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXNmN2YxS21ocjR6QU12aWlCMmg4MllFTGJDNi13S0NrN3NVQk9FME53ajRYSHA0WFA3TWdjYlA5c0taTjR6ZURaY21DaHFXaWlIczV5bTBRSGF3Q3JMVGJvdlRxZ0k0N2pyWFNudjJ2c1hsamxIaVY5OHg1LURCQTZ1ZG1BbEFLYzR5VGtKMm1ZdFpIcmdZbmFMbUdLdVNZeUQ4Yg?oc=5",
-   "published": "2026-12-16T22:54:25.000Z",
-   "cat": "emas",
-   "lang": "id",
-   "impact": -1
-  },
-  {
-   "title": "Gold slips to two-week low as dollar rallies, yields tick higher",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3hxbzZZdW9NbWU1T3p4OExpbUoxbzRYdzFVNklkVGJfbGpLSXpiN0M5VXJDUWtBMWZuTzEyN0VsckhybXBCY0o3Rk1zbmpOTmJxRHgtZGVaTTFlLURMU01uc2owSHMwMm9UY284ZExvNXFkMlYwaWNsc0laLWI2UWxUWnl0WjBGb20wSmFpZGM0VW01d19ZQXlxY1NxVVhzN3VTWWkzeWpCYkdHcFMyaWFNVV9POUpmT0tfd3VNVzBpWkI3?oc=5",
-   "published": "2026-12-16T22:53:16.000Z",
-   "cat": "emas",
-   "lang": "en",
-   "impact": -1
-  },
-  {
-   "title": "Iran Ancam Lancarkan Operasi Opensif jika Blokade AS Berlanjut",
-   "source": "jurnas.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX1lPT2ZkbFZVcTI3VnBqcXlpdlZmblBTeEU4Wmpvekx0MGxqdXI0aG1WODZ6alNNN1c4Rkt1Wk4wOVc0c29fck9WSWFFMU1HcHplWGtvQ3Y5MmpfWXBBQjFEelNKSGdfdHU2YXk5NUpIZ0F4aWtBWmFpZy16NktOX24yM1lZQS1WREZvLVlSZzZjLXFPSmlOVXJwRnc3WHg0?oc=5",
-   "published": "2026-12-16T22:44:42.000Z",
-   "cat": "perang",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb",
-   "source": "CEO Economy",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12NFFKQ2R4WWRNZGxudWpDdWN1dEZRZ0ZHWDk1LXpxbzl4emswQXZlVDdMdFRvanRaMFp4UUQtLU1ENjNoSU5oNkdkdUM2dFdxajR4Ymw5eGU5OHZYa1dzWnVKSzI?oc=5",
-   "published": "2026-12-16T22:44:32.000Z",
-   "cat": "dolar",
-   "lang": "en",
-   "impact": -1
-  },
-  {
-   "title": "Pemangkasan Harga Bitcoin 50% di Tengah Tahun yang Bergejolak - Teknologi",
-   "source": "Bloomberg Technoz",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSUx2ZW1Ual8wclRlVDNYWU1GdWdDT3BvZVNxaC04LTFfM1J0cFQ0allUZWxhQkt0VzlUbFZhUzBuSC1MSFhQTEJ4M2trRlRkem54aUl3RzNxUThqUFdmenBUNWd6NkI5N1A2QXU1X3NuUHFyeUxXNGJjcHRpaHBfTU5CWS1nMUxZdzZzYy11S19NRzIxVGpFcE1LM3JyN3lCUmppQV9HQ3g2djlMZjVWWnB3?oc=5",
-   "published": "2026-12-16T22:41:01.000Z",
-   "cat": "tarif",
-   "lang": "id",
-   "impact": 1
-  },
-  {
-   "title": "Bundeswehr Inspector General Breuer fears escalation by Russia — Der Spiegel",
-   "source": "UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXRRcGF4d3dWSVdjX3RCRWQ4SnRwOUpoN1JUOS1DRVFYWWFwRURyMzhwUUxnQ1plODEwMVo2SHJLTWp3bEZKekFwcU0zNFlOSEVvQ3k2cm5mNlZPRl9oSkp4S1d4WGhYV2Nmak9Pc0ZfRnROaTVNTWVIY2ZSS2F3UTlCV3k5b0hPVVhEWnVyeTN5MlZTc2RXZTVTRVprU3RsRGFHNjBsbXdJeU1URWFLTW1JXzg?oc=5",
-   "published": "2026-12-16T22:35:37.000Z",
-   "cat": "perang",
-   "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "Dolar Australia Turun ke Level Terendah dalam 18 Bulan Menjelang Data Lapangan Pekerjaan Australia",
-   "source": "www.fxstreet-id.com",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTVNuTGpTS2hiMy1URmNlYkJTRjlWQ0tjVWgzUTRuTTRoTTFJWmpBTi1SWWdaYV9YVFRmbU5vWmRQVEJUX0xyVW1xdENsWko4Y3ZmQjhMcVhBTmVuc1lhTHFXclpuTDBNLTB3ZzJWVU5nR0dPYXJIWkZuNloya0VzRnVmcmhzbFZvTmNiYi0xR2JEWk5IV19xRXNycDVLMHBXOURrTDJueDhSbnBxN2JWZ210OHI2bktjZmdmN3NEcHRsb1l2aFlKQ2I5V0szd2t4a3JwM3RHSVl3TXl4?oc=5",
-   "published": "2026-12-16T22:35:01.000Z",
-   "cat": "fed",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Harga Emas Dunia Anjlok 2 Persen, Sentuh Level Terendah 2 Mingguan",
-   "source": "BeritaSatu.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU0laYXhid3JOTW1Pc1NHWmNtVzdjZ3FvMVZqSTdqUEFZV3dKQS0wcXI3QmI1YVRUSUxXVUR5VFdyQVBkMXFCUTE3S2hQaURjem9rS3kxYmZ2a0wwQ2dTM3plbF9IZU1VOVhPU3FkSktNUG5KUHQtaGJpakk2TWtPaVhzUGoxOEpmMGpzVjdWOXdxVjRUcmJ2MlVJeVJiVkZScHVqOENyR3JiNFpp?oc=5",
-   "published": "2026-12-16T22:31:00.000Z",
-   "cat": "emas",
-   "lang": "id",
-   "impact": -1
-  },
-  {
-   "title": "Markey to Big Corporations: Give Tariff Refunds to Consumers, Not Rich Executives",
-   "source": "Common Dreams",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85dkROUVpXc20xM1NaeHpKMU5rZ3cxVXlPVFpvOUpmNTNzeUJqUy1oMzZMd0FqalcyTjB6OTJBZEVLYTdSSEV3cnV5SXFHY3VuM1pzcGs2b1FJVGZVd1REdkJHSGNuVzBrN3ZIdXpQcw?oc=5",
-   "published": "2026-12-16T22:26:44.000Z",
-   "cat": "tarif",
-   "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "Dolar AS Capai Level Tertinggi Sejak Pengumuman Tarif Trump 2025 - Market",
-   "source": "Bloomberg Technoz",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNDJqVk15Zm9xODBtVkhZU2hlQkNESG1pSjlvQ3p5RVZsM2JGWDFneTlpRVNqQ0FWalBGRXRpYjM2bS1kTFBzYXZtc2hOMGZ5NUFDTDVZVHZiRE9waUwwTmJPQUxkYUhnemJfNnFuY25uQjNUY0Q2Z3Z4bnVQekpCcWZ2TUNmd0lDdGNIMkJ3U3g5Slk3cjY1ZjRYYkJYQ2VjajBDZ2xYbzNjcFAzeFloOG4zcGtwQkk?oc=5",
-   "published": "2026-12-16T22:18:21.000Z",
-   "cat": "tarif",
-   "lang": "id",
-   "impact": 1
-  },
-  {
-   "title": "Harga Minyak Naik 3%, Dipicu Penurunan Stok Minyak AS dan Serangan Kapal Tanker",
-   "source": "kontan.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXJ0UjhMNlloak5FRG51STZ4ZXFLRVlna01JYl9YV204TGI4SGtaS1VfWGxXZnNOREdTcU5aSUVtYTI0bWhZTWRsRHNlbGlTVjJPZHVVT19MbVFZT2ZMUEYwYldFQUZYRDNGTGsxQXkzR2lTQW5iXzlDelVtVjRTckJ5LUVNTGN6Nl9QRks4RTdJb08tdS1nSnhFUG9vRVBmRzFTRDM0MF9MakdoYUp0eklnaVZGVnhL0gGrAUFVX3lxTFBHRDZDZnNQcmRYYVViVUFZd3NyVGdBX1hhc05KaDVfNkwtT3JFaHJITmlzRkV1WXphbE5tRkJOY3V5Y2FpR0JZSlEzdnlYWjlkc2MxeWlvZVktWmw0VXE2X3BIYS1vRFVOTE1QenF1YUVCempRR1VuZlRtdVVlaExDUmtzQjJ5bG45eDhHZFdDZlA2amt4akh6M0VROXJPMm5CalhUZGVlY1Q3SQ?oc=5",
-   "published": "2026-12-16T22:15:54.000Z",
-   "cat": "perang",
-   "lang": "id",
-   "impact": 1
-  },
-  {
-   "title": "Pound Melemah di Bawah 1,28 karena Kenaikan Suku Bunga BoE Terlihat Semakin Tidak Pasti",
+   "title": "Prakiraan Harga EUR/USD: Mempertahankan Kenaikan di Atas 1,0650, tetapi Mempertahankan Bias Teknis Bearish",
    "source": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR1lBdkp1aDFLXzQ2UnB3b3lVMnZ3bjFYSDZTY3hhR0FFX1phRm5MaVIwRmVKTlVERThzVDZReGd6RFAtb0RVTjZjUjY0RUxBOUtqckU1STZMLXV3blZkSnJWaVBrdk5KNHVXQ3hRbzh2QzgzZzZTTnlMVG5QN2pJak5sZi1QUnVwZ2JnR0MwSGw5ODNVMlRPeldwamhwSi1MWEdFdi05N3RHVWxPT0t3bEdhekl2ZU9jcjhCUlpQVFAxeHRsT21OVE9nZUtBQQ?oc=5",
-   "published": "2026-12-16T22:15:21.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZ3Bycl9IcFdlVVV6NW9pWXZpZGJuY29XS0lqT0Z3bVFkOHhLWHotUGZwUnp4Y2dJaHZkVmFEOFViVWpiaGZXVmVTUVJ1NzRad0FYOXFnWXkzSEtGY05Ha3lIVEluNWFiVFVpcWlNU3BHNXdiSGs4Z2FMNEtFSHh3bDh2UldNT3g1b0tTWGl1Ti1HVnVVQkNsTm9Qb18tMEZLMXVHT0FIT1dHcDI4bjlycmotY0ZUMHAxdmhqdEdBRktyamgzUmVEbGJaRE1fZWMyREFuMjBleEpFV20yTUYxbUUtLVY?oc=5",
+   "published": "2026-12-17T05:38:12.000Z",
+   "cat": "fed",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Harga Emas Rebound dari Level Terendah Dua Pekan, Ini Pemicunya",
+   "source": "investor.id",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbVBoQllaQ1VYZUxqX3l3OW9KcXpFemFzUzhUaDVsdFpDS0FFT0hpY0dOaUxqMzAwUEs0R2FJSmsxZXZjRXJGbW9UdXlmcDlqYTNYMGVwVmdWMUY0U2FTRk8xQ2JoakFzQzJHckVZdzBiVlpzcTQ2Z3l2VWJkQjZxOEFHVXZEcy1EbDR4cHlBMko5LVBwTmZWOWM3bXI?oc=5",
+   "published": "2026-12-17T05:34:22.000Z",
+   "cat": "emas",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "BI Rate Tak Mampu Menahan Pelemahan Rupiah, USD Tembus Rp18.448",
+   "source": "JPNN.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLWhQSXp0dEF5Snp5clJSZmVjaFFTNTNfNDBvcG53aDRfZVFXSHJNeGJlQUYxSFp5ZEx1RVpFWkVJU1pfcURDV2NxN0ltMlc3REw5aFg0b09aU3k3WWFOWXFJSkZwWUZhUWFDSUtLMk93SDFWQXJpcExmcjUtMERVN21LQ0VHajJSMktBeFB6SHfSAZMBQVVfeXFMUDE0WFRGeW5yZklhcE42d1RXal9fUWVEd1hmOWVwZW5UeG15SklGcWxoZml4VFZzbWRSWTg2cV8zMDB3enZ5c3FWdy1hU1FjNHE4eUlKbUlPX2YxdTJlZTJGclRHMmZJZWM5SFVnUFJlZUdCeWlKRV9QTjZGYjQ1akJxUU01TjFVR09VLWtKWElUa2lB?oc=5",
+   "published": "2026-12-17T05:32:47.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Nilai tukar rupiah melemah seiring kenaikan harga minyak global",
+   "source": "ANTARA News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEVoT2R5RG5sVXBna1hUOVEwOUpKOWJOOHNqZzl3cEplRnNhSG9lQjZHUWJoNW9tYWVGekUzb0RqcHpXeldwMDB2aFpxMV9ud2lHS1lOVi1VOVI1WjJMTHVfYWlTbmZPMENkT2QtSGVPcUMtQkpHVUN2c2dybEdkdDdmaXoybDRpVXBNYkNNMndiUmFUMzl3OUcwR1A3SmhMVndfRzNuZWtmeG8?oc=5",
+   "published": "2026-12-17T05:32:22.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Harga Emas di Indonesia: Harga pada 17 Desember",
+   "source": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcThqTkQ5bnktNTZDWFZDTzZRWWR3bi1nREV3UHN1SEF2NmxGbHBqMHdNb2dwU2s0YnVOR0lfY2hSdDliTDF0NS14Q0tMb3M3ZnhQVVVUVHVBRi1CYng3NXFEeDVWamR0RVpxX2pUcWptbFNpNHlRWXk3UDlOMDNqcGZQbzBmdVY4dXkwTm1EdWdJZFNiczVzREY3N2lPeXZHeTVBc2xjTGtxS3M?oc=5",
+   "published": "2026-12-17T05:24:23.000Z",
+   "cat": "emas",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "India's FY28 growth seen at 7.2%; inflation, global rate risks may prompt another 50 bps hike: Axis Bank",
+   "source": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd3EyeTd6aWdsWHNrVDM0TFZuTXZmWkV2dmM2cTdOaGlGNm94SVNRZV80eUNHcmx6c1ZDMkZ2QldHeUZuZnEyOGZxMWVQRVlkX0pXNXRUOGU4bnY4RHVIblpHXzlJV2RfdzZ2NjV1MUFPVDhwLV8zWHpBMG5mdVN4ZEhFWkl6THZLYjJhczY4U2Zfa2hZdU5BWnRxUlZHQmViVnBqWlk2d2JlV1pxSTJqNGxDbXk2d3RRbjduaG5DRHU1S09rT3kwdklxN2haZUFCTVhRZEhsZjk2ak5oZl9vbXRXb2s?oc=5",
+   "published": "2026-12-17T05:23:00.000Z",
+   "cat": "krisis",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "Rupiah Melemah ke Rp18.417 per Dolar AS pada 17 Desember 2026",
+   "source": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xa19FZy1aT0FjaVpmcHE5Vzg5bFN2YnVrR01BeVkwVjF0THBDZEZGUWtzNkJxWmh4WjM5RWhaZ1Z3R1k2cXFpWlFacDE1dlVOZmlB?oc=5",
+   "published": "2026-12-17T05:22:48.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Bidik Produksi 20 Juta Ton, Darma Henwa Genjot Kapasitas Tambang pada 2027",
+   "source": "Warta Ekonomi",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGI3VzV5bmg3RUpMbElkc2FoZlpTeEFpb3dtWkN4emR0SktqMlR6d2NOUk1SaXQxUlA4eDdPM1FNUndwT29GRHpMbEdkd0pGcVhQUzdkME5uY2x5WW1lRmNzTnE5ZnRHMWpVX0dXcWx0dEtkdWtGR3BfRk9McUtfVWVoN1NLWGNueXVNS3E3WWdrOHhDLTNRbzZLa0NvMDI2RlJjTHZPN29TcHpSVlBDcNIBtgFBVV95cUxNUWQzdFZWc2x0OE9oTTBYbzZqREgwV2VUeGxoRXpLQ21HUldWZTZLYzdvd3FPY21Kc3llM0stMXRjakJ5bVdBVHptXzBLY2IxT01ERmNRUjdRaXUwUFBPQ293UFhteXdtaUtQNFRWUEEwb19CTDVsMlZpOHpOZkl1OU0xYklKSHk4Ykk0YjFqM1NBclVWel93MS1XaTFwbTZTSTBqMGFvU1dMbUxhWlB1MnZ4WG9qZw?oc=5",
+   "published": "2026-12-17T05:21:00.000Z",
+   "cat": "pasokan",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Trump’s tariff war: Israel’s push to protect billions of dollars in exports",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wQkI2VTdXR29nTl9ONW9uLThWMGY0eWE0Zm91aldnRTJoQUZVNzhPUWpKUUlta0pXZnVmSTZydWNENDNoNGJOQ1Z5Q3BCS1Uya2RybVRSU09XdDZXQmFWbmVNWEo?oc=5",
+   "published": "2026-12-17T05:19:07.000Z",
+   "cat": "tarif",
+   "lang": "en",
+   "impact": 1
+  },
+  {
+   "title": "Video: IHSG Terkoreksi hingga Dolar AS Kian Perkasa Tembus Rp18.440",
+   "source": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUtkQ3RJM25pd0tuNFU0MmZBMEs5ZTJ5cTgyU1BxeUg5bkgxdUp1cjhOVWtYaUQ3VzJ6bnNGQlp0SjhrZmQ3R0JBd2Zmek1GLVRqWXZBTlZ1T1NpZ1N3clBCb3Y5ajVLNE5YVHRVWXRoanM5UVJJY1dMZGlxcEZXS1RnNmJaVEw2YzdZTmk2X1kwbXg0cHdOdmFOOF9WNnQyQm92ZkdRYnZxVzI0TUF5MGpVWVdTLXA0dlhBdWdkZGVGVW1PLWc?oc=5",
+   "published": "2026-12-17T05:17:55.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Rupiah Spot Melemah 0,23% ke Rp 18.446 per Dolar AS pada Kamis (17/12) Siang",
+   "source": "kontan.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0cxSmlqaHlNX3ZnZkhrRGZqWk1FTFRJa2FVNGZSRXJtckVMamVGNWY3OW9RNG5zdWNzWFpnM1Y3YUctREk1bUFkRlZBMjFzaExPUXM3bllXU0tEamhhOGVlWDdFcEdwdWpHY0xJblVqemxGc3lYbDkwM2pFc1FXTGhTa0tvaVpfOEMzZ3NGelY1b1JBdEpUb2pESXVlbFpXWDdqV3J5UmFEQdIBogFBVV95cUxQdUR6M2tlR19RZVZCYVZtWVlXWXBqWk1wOEhPaFM2Zi03dGdldmpZZnRMR01QWlRZM1g3MHdzMkxFUjBYS1hmQnlhNktqTXJuUlQ3Ui1iZms5TG5Rc1BvZ1NVdkNRNXRjbXJKQUVjNWYtSmpEZmtLYkhFdElOOWduRTdyVHZMTUJ6czcyMlN4TVFOWVo1M2FSUnNKSmdQT1lFb1E?oc=5",
+   "published": "2026-12-17T05:17:26.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Siswi SD 9 tahun tewas ditemukan di ventilasi sekolah AS",
+   "source": "ANTARA News Riau",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXI5NVo3X180UEloenRhRERnWmduUmlycG5qenhLdWs0Mmxra1pic3pZMmt2NnhIbVBUbnk1U3Ytc2NiVE1RMDUyMXRYaUpsY2V2azJ2VjJQb2Frb2hiNU1QQ01WbjcyYWRtWEk4bVBoVENfc05CbF9iTGFYX3JoWWhUeDI0REY1UUE3SW1sVEhmalAyc1hQTGpxaUZGa2s?oc=5",
+   "published": "2026-12-17T05:16:22.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Mexico will continue pushing for trade deal with US after boosting ties with Brazil and Canada",
+   "source": "The Press Democrat",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUFPRktiMFpRaWZMTWg1WWFSQXJvaEN0dFpDQkFZb1RrY1Rya09ObDdyRDFCRkhBNmFhaUNKUHdaS0YzMkY4YWUwanNSWk5qRGRUSUowdTVvNEFrLVBFdjZ6elRkS0dpN3pPQ0Y1Y1cwOUkzX1dIR1Q0ZUkwY25lWmR1Qzk3OEVSZFlUWQ?oc=5",
+   "published": "2026-12-17T05:15:00.000Z",
+   "cat": "tarif",
+   "lang": "en",
+   "impact": -1
+  },
+  {
+   "title": "Rupiah Kamis Kamis pagi melemah jadi Rp18.417 per dolar AS",
+   "source": "ANTARA News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGR2UVk2VXVTSXg5Z0hIeWNoWGdHX25HTGlPRUlDMlJzaGlfSDFYSXVLd1l1YzU2eW9qeXV3QW1OQUVFNXVRVFRTdFVUR0s5bFMtNlNBb1Fsb0FRRFdabVVuYTBiMHgtc08tWG1fVGpaTk5IdWdzLUpKaTZEV2ZpaHNiR1IxQk8walQzR0xkM1JFSVYxTzUwcEt6TDQ?oc=5",
+   "published": "2026-12-17T05:10:30.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Guterres warns of the risk of a regional escalation of the war in Sudan",
+   "source": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVThLRzlkODA5VXdBTElrMjhkMVp5Rjh5QnVqYmtXRVZjNXFiYVNjS090bjIwWXRXbDRzU1I2dmVJenZHVHdtZmhGbjNWd3VyaGZLcFJ2R2xTbmxoZG8wRndyNWs3TmRPZkw0QWM4M25pLTU1bFNON002TUVxQ3BYdzRRdndkaG5lOXNOdTUzUy1WRkpmYjdWWXZxcG1mSEtrQzVYZ000WXpoaFRKVm9ZWFZwQ3nSAboBQVVfeXFMT1ZPOWtUUjYyX2VUeVdWQUxIcEpVSXVyeXVaYy1aZHQxTFRuZEszSFpyQlBGdU9sc0s0a3JKNFVhYmoxLWtibzFVcEtfUU9LdWt2SmRzSUc3cmNFU3NJLXF6ejBNNnBMQlNGMFVPVkMwRmlBM3Q5ZlBNbWV2QnNwejNTTUdPY1psNlY3QW10MzlVRHQzWGhXLVNNYUxBeXBiV2JtUERONEtpYk9XTmduNm95NnhfeGxhcFNn?oc=5",
+   "published": "2026-12-17T05:06:36.000Z",
+   "cat": "perang",
+   "lang": "en",
+   "impact": 1
+  },
+  {
+   "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNek5lMnlrZ2M3YkY4VFprVTlWSFZVVFhIZTBrbDlOTHB1a3JCX2xMZWZRblZybXBXR0U4RWFVb0hyZlduUl9vX0ZrU19DempZTkpKZ0t1cjFNUHNLV1BvZFBvaEVKUlg0cEZiNThSV3YtWW5mTm5MYkdKN05XRGdYUkdFMDhvVGZ3bzdGVDNGeW1sU2JrRmptNFJfOVVySm45Q2NlQjF3QmJLNGNtUFAtcWV4VzY?oc=5",
+   "published": "2026-12-17T05:00:00.000Z",
+   "cat": "pasokan",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "Sekjen PBB Utarakan Kesedihan Usai 4 Pasukan Perdamaian Tewas dalam Serangan Israel",
+   "source": "MetroTVNews.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1NDSUtjMG1hTUZKYlVpV2JKdTQwYnZjdWZuaXAyU0RPWUtUQVlGVEIybXNWN1hZREFQTG1mZ0dYNzdGMmpRdzJnVnp6eHJ6U20tR2JSclhyUHp5M05aeHYxQVdqWG1ZeDY2XzBnbWhHSEo3TkdjenF3Tm5RYlVfczN1bWZXTnh6Q0RNdTdKejlKRjBzdVJ1U2hQY1g5WWZENzY2Ullfa0FzYmpQNDZiWHNySUxrcXdVS1RwdWhrdV95STg?oc=5",
+   "published": "2026-12-17T04:57:23.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Sudah 110 Tahun, Rusia Belum Balikin 91 Ton Emas Rumania",
+   "source": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmNLNWVvYXVBZ0trenE2akVBeHNrTE9UQjZkMmVqYjVFS1VBcHY5OTR2UDR1Nnp2UzlZUWZoZWNBcXUtNHNxRm54dWd4UWV6YkhMMVFlcWlXcDl5Q21sTXpXZnI5Qi1xQnlUVFpVS2hRamNJV3hFREJCZmVROF9ac3hienJPZ2k1WkZFb2dQX3RLT01mWUEzY0YwSDBZMmtkRHNVcTh3MU5ob2FfX1c3ZHlIenZYVWRzLWs2Tw?oc=5",
+   "published": "2026-12-17T04:56:29.000Z",
+   "cat": "bank",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Gold rate today, December 17, 2026, in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Joyalukkas, Tanishq,",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNOWZ5TDdNdUI1WkUtSlZMZnl2bnYwMm9jRFlJdDR2aWp3eFhiZ0hGMjZQMkFDdzc3TlE1ZGNMQllOeGF1a1ZPSUwtVFJMaHFvS2MyVU1Nc3FfNy1ZbXJtUU9hOUhxcEVSNS1rdUdNcmVQQ1JiUGwwZFpmcjZsLU1GV1NIVGxHZS05T3BGcFdLMV9BOUhGT1dJYVBQUXVUOEI2a0trOWNvVWg1cEhOeEZBODNuMEZNbEF1cXUyUTFBZzAtWS1rSnFaVUpRTmdPMjRvSEw1SkhRYzIyZHl6Z1h6VTRpVllZSmJUVXpQSnRUVmR4SkJLQlJ1M1YyemNxSG5XQW9jSC1Sc0FUTmNEcTFuY2EzX3lhMktYQTM4VEx1UWVaZlRVNWdVcDgyU0FGWTlXQy1GZkdNTzBDUdIBvwJBVV95cUxQNXkwSDVoSDdlU2l3cmd4clNxaXZwNWR4NExVeHc0b1JBcUZJTmRPV213WC1jcUVxS2Z2bkgxVUdSc3JoVFVBVXNXVHozdkRsd3RZU0YzdkVyOTlaNG4ybkE0aXVCRWR2ekhlR2lfenRyRTVmb3V0UDZJS1VERlBTNjY3c0RWR01kSFRtSXJIYTVjOVNHc1NMU1hubWZ2clI4VktDcDBXaTRBUGc2QXpHUkJjdUJYODNaNkpfQkoteG13VGJJSlh0OHBxRVAtb00tMjdYT1UtSVY5WFFaTWNTMzFFMDIzZGUwU3FlYTlSTGpfX1JNQ3NmS0YxVGFuN05DTmNMSXBhdDF6T2xvVmJ0QzhTRDY0Z1BOcFhIeWdfU25hWFNOS3g4Z2YzM20tQ0tmbjNGSElqNDZqdDdrdWI0?oc=5",
+   "published": "2026-12-17T04:56:17.000Z",
+   "cat": "emas",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "Harga Emas Spot Uji US$3.700 Saat Dolar AS Menguat",
+   "source": "XTB.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2tpYU8wUi1JdXVBTlNTaUxfOExtZXJKVDhhdVIwWFVrdzZuall0bUM1M3Z1bmFSNlR2a3A5SGVMYTBQN2o2c2FHNGRTX2hwYVRZeWpCSUpsX1dyakxFRmRtamhLSHI2NlhSQ3lXS2Q3QWI1aGdZUzVaU1lDTFBUY3JqdmpnYVBFcUJ1NnRXWE5GcUFH?oc=5",
+   "published": "2026-12-17T04:55:26.000Z",
+   "cat": "emas",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Chennai gold price fall by Rs 80 on December 17, 2026; check today's gold, silver rate",
+   "source": "DT Next",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTRxSjFqSjZEaTlwNFFtUGprdExqaXpKZEVESXhETUxwVmVkVlY1dWVWaURUck1fM3Uzb3N4aWhZX28tTnpraGFDSWN0MVRfTzg1SzY0NzhIRThTZFJIQTg2czhvMkRldVhqaHNheEZzczItZ1hjOFRTQm1lVjBhSjdQUFRYOE5LTkYyRm1OZlVpYkFPNlFwVHc1dVVVSzFpOThJaG9PQko1RDJMV0RjNDhPX1B5WGNi0gHGAUFVX3lxTE5mTkJ3MGpfd1dJbWM3XzF6V0pPMldoVHdVRkppRi1waXVpdmluZkd2bFdGWUNBVmRVNkJtXzJIQVd4UUdlbk9RQ0FSUFVVMXVER1F3Q3ZDcXlCQzBPUDE4UmNOZHhocnVPNDM5UUkyd2FfSFlFQV9YTlRfV3FBZW1nX2dTSDRja044VjY4eUVaMU1mb0J2MlU3X2hfNDhFYWFfeDR2MGZfT0F0clVua1JCUG5MRTlTSFhibUlsdEI4WGNXaUhVQQ?oc=5",
+   "published": "2026-12-17T04:54:54.000Z",
+   "cat": "emas",
+   "lang": "en",
+   "impact": -1
+  },
+  {
+   "title": "100 Jam Pemerintahan Eisenkot, 33 Warga Palestina Tewas: Gencatan Senjata Gaza Kian Tak Berarti",
+   "source": "Nusantara News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVhDWk9tazlrR2NfM0hYWVl3clljaF91by1EOFpIVEpBZUlweTlONFhSclJaX1N4VmlrOWtIemFWNFpaUkt1QXd0UTZOWnl1RWd0UDZWSVY4ZXNjcF81cldqcXM3MWtkTnBvOVhwcDJWeEtPaDdudVFlS3JHUUdPS2NDanZIMHdySnZKRnhsT2Z4MGpvemxSRTR5Z0N1WmNwRERCWDdhVjB6Y2VRekFRT3ltRG1Dd0E2QkE?oc=5",
+   "published": "2026-12-17T04:51:00.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Trump: Putin Mau Akhiri Perang, tapi Zelensky Sebaliknya",
+   "source": "investor.id",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLW1hcm0wcWFSbWtCbjJZc0M5eEhkMlk3TFh3RG8wX2tUUy01aFRPM2tfVldFei1LQ0stTldvcjBpT1FoS0xXemtLWVJaOGJheUZ1NHJ1S2FHVlE0ZTdYN28tN3V5OXE1TGxtUXl3UWdpX255emlEVW4xZEk0SUt6S1pXYVd4QU9VaW9DQS1ULXVYUkNiOXYwTVFfYw?oc=5",
+   "published": "2026-12-17T04:50:00.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Gold (XAU/USD) Price Forecast: Bearish Momentum Puts Key Support at Risk",
+   "source": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT3VIZlp6WFhvRXFvaGNqTEJ5Zi1mQVRFQkJzMWt2dGJmVWY4MjlwRm5Vbm1kemR4UFlxNFY0d3hvbHhBWHRweEUyMmVpTmRKUDlTS1hqSXpKb0pMMVQtT2FSQmVHUnN2UUxwLTJHX2syNzRfSVdxVFJiZ0VuaFBzWGhEaG5tbXZUalNsemM1ZGlxeHNQY1pmcjZac1lrcllpQUlHMXlxYlR3ZUhyRW9Gdlo2VEVDdGZlbVJwSw?oc=5",
+   "published": "2026-12-17T04:49:30.000Z",
+   "cat": "emas",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "API: Suku Bunga Tinggi Jadi Tantangan Bagi Industri Tekstil pada 2027",
+   "source": "kontan.co.id",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHgyc0RoTFRLYUQ5dGtKaVZrajZyRzFtY3V3WVBOV3ZzcXQtNmNEXzdWYk5WSjNiWGtsRDlOa3Rwb0RiaG4zUHRFNnVubHoxdHJKNzUwQjh5bmF3QXpjRkN6Z2ZBWWdCV0lOQ0Z2cm91ZkZ0V0NjeGJFdmhrOHNWOV9jR2NjZ3VnTWhHRXEwcmFLdkhRMGhSRGNHZl9zdDBIVXV6eVBR0gGfAUFVX3lxTE1jdG9XMEs4NWFPcDdJMFdFZTYtR09QT2Y2R0dXU1BVNm1NTUEtVXVRMFpzeFdlTEptQll0dXE2SmRGdmhSUzFpd2VqZWdoMko4aFN4a1QwSkFrZ2VzNmNzcGVWT0JLcllYaElFbmFsSm1sbnlCbjBrOGVfTUx6ZXVTbEFWSXlmNEhkcTF2RWFSZDZ3NEJaS1RWOFJXYjNkYw?oc=5",
+   "published": "2026-12-17T04:45:46.000Z",
+   "cat": "fed",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Prakiraan Harga GBP/USD: Rebound tetap terbatas di dekat 1,2750 karena kenaikan suku bunga BoE membayangi, bias bearish berlanjut",
+   "source": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSXhOY3NaTy1WTm1FdGJxS0t2X0s0RzVyZ1pKTFBWXzVQM1pnTWE0N0thWjhwdWZreG4zakprSTF4QnFSTUdvc0thTWNaYWs5cW52NDhqRm5EaVBTLV8yc21HQ0Z1X29ndVZ2RFh6OG9xUVJPRDFUYUluOEJFdElxa1ZKYXN6dTU3TWk3Y3FDU05uakhtQ1hsOTIydl9raUlrVEkwMUJYZVpQT3ZHNFFaS0I5RmczUjRKTG1OQ2M1UGNINVpFZXZfY0pqMDVQTlRLT1A3QmdSbDByZlZCYjVJNUZpUTA0MGFfS3dwVm1WYTdBNko0MDRfR0xuQmw3eFNScmJj?oc=5",
+   "published": "2026-12-17T04:45:40.000Z",
    "cat": "fed",
    "lang": "id",
    "impact": -1
+  },
+  {
+   "title": "Rupiah pada Kamis pagi melemah jadi Rp18.417 per dolar AS",
+   "source": "ANTARA News Yogyakarta",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXVrbmRBeUhMaTF2RVBNWVRIaHl1eEhFNVF5Wno0ZFJxamw0OTgteTRUSDhGYTBsZi1ZTHBXQnRld1dIN3I3cUF2Y1Jja1N6NDQ4NGw0OHM0b3hlS0p2eFNXUFhRUkZxYUFWaGtaTzc4a1NieXFIRXVCZ0F0NXAzaVpUY2NMb3ZnRWhfNk5Hd2tpX05LSXZTMDBoZWIyY3NM?oc=5",
+   "published": "2026-12-17T04:45:18.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Breaking! BI Naikkan BI Rate jadi 6,25% di Desember 2026",
+   "source": "Bisnis.com - Ekonomi",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYjhhZjQxWUFJelg3cWVOUnd4X2xiTDFjbkEwNmRVbGVoa2FoQVFQQjJYWlpSQlBKTVJScmNhT1lubW50Rm50LXAzOUVxbE9IMjJxM3pmaTU3RnhtZ3FHOU15VWEtNHRpNnQ2NGtjVnhzaU5pa2dVbWVxbFVhUjBJR1BqbFhBSnZIa3hlUERDUnpvcGtUbHFILXNJSllDX0gwVjdFNmVhTQ?oc=5",
+   "published": "2026-12-17T04:43:33.000Z",
+   "cat": "fed",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Emas Pulih Lebih Jauh dari Terendah Dua Minggu; Prakiraan Kenaikan Suku Bunga The Fed dan USD Bullish Batasi Kenaikan",
+   "source": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNV1Rkb1poQzYxX1BVc3NNQ2dOU2F0ckZQT3ZjeTdSTEtDUzg0Q1FnSng3T2l6ZXBIcjlIZW5ZVGlBc29DNUZQcW5NdW55NEowVFB1cHVvNEFzMGVGZ1BMRkMzQW9fd2ktTXhBaWYtNmdpWW9oYkZNYl9UOWRGV1o5QVVJZ1lWRkJZbE1CRl9XSDVJSE9KWVE3aHJYbTE1OHppVFphTHhsZ0tiMWZuWThJeUNfM3liMXZIWDFuRU5OZjFZWWdFb2hlVjlJNE01YVRuZklqUWk4VktabGtsOE1rWVBiendsLWxiRV9xRlI0NE1KbldINVRLUDZqdlhtZHRRN2RKVWxhQQ?oc=5",
+   "published": "2026-12-17T04:37:26.000Z",
+   "cat": "fed",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Kim Jong Un Mendorong Perluasan Produksi Senjata Korea Utara",
+   "source": "kontan.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDBGVDBhNm5QRTgtSkdIbWRGM0hHUjZUTERxUjgxRU5MMlVWRXpJRDR2SHljZzVJUzY2NHRDelZSRkFyNEhleS1PenRibW10TGtsMFJqMHA3ZHV5ZzU2N3BFMmRBQ01VaXdsUTJyblZaUVBXWkJxZXdRMlloaFpXdkw4cUZmbEpKTTA4bnBiQ3FmYWNrV19jektFX0FHYWxBWFHSAZQBQVVfeXFMT2NwLW1vM1NyWS1SQmhuVF9SSmF1Y2ZnT25TVHU5TnBCWVhyaE1XV2w4NFJqeDRiaEtNdGNZV0xvM1B6ZkY2TWNpVGU0eVRuRkdQZnlYZlA5ZkRESEJLdWtyZ1ptanIzSW5XM0pXclh6QmhMTm1mYndVcFludG9kLXJIZ09lNHEtN0pWZXVBU3l6emoxcQ?oc=5",
+   "published": "2026-12-17T04:36:24.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Gold price in India: Rates on December 17",
+   "source": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWw3ZVE5NkxhM3NoemNfTmRjV2FONkppc1FKd2RzbWg1aXpwdlVBZG1wRnZSUU4xWEgya3ktSDZrTDh5N3ZvREN0SW90d2REZmVLRGtxNDJ6RHBENlF2TUF2LUZQWlFXTnJFQWREQTR2aU4tQUdXOXI0czM3RnR5d2JKajBJSjZTTXhrRUd5cWt4dUdXLVBjNnJqemE4ZURwRHRxT2ZB?oc=5",
+   "published": "2026-12-17T04:35:11.000Z",
+   "cat": "emas",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "Harga Emas India Hari ini: Emas Naik, menurut Data FXStreet",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OR2dsX0hjZVhCeGtDRTFvUTlsT09uQml6Y1dxa0Z2RmZWOFRvWk0tajBCVkxocVhsVXFLd2N1UTVQNWJrU0dVQWl3akotczNJdzN0U1B5bl9TOFNSbHZBTmJ2SmpVa2xI?oc=5",
+   "published": "2026-12-17T04:35:00.000Z",
+   "cat": "emas",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Gold price forecast: US Dollar at 21-month high, Fed rate hike bets rise; what's next for yellow metal rates? Key levels",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOWJCV2QxMUYwMTY1dmtoNmNtdXBERnNXMGk5NVk2ZG5rTkNEa01SbUZ4ZFpVYWR6VnhXSTEwb3dOdmJ1ZjVjdFl2WGxPdjQwbHJEb0RZVVR3bHZXTEVmdE1hbWNQekllbnJ2ck1BeFB3bEtBV29tNkpITDBESWlpNk5aWmRLRnhSdURzLU9FQTgwOTViOVBOSk1BUV9ZRWxyRW44RVJZZGp2dWlEdUhyQUxnWDVjNXRKenhUdWpUUmFSZmtUYTRsbGQwYVZaNm5JMEV0X0tRY1NETWlLakRWaDZCdFZlSkFNOWd4R2ZoUFJOUUlqMjJwNGRkNlU4Z0d0NXctM0MzSlUzd1FRWW9qdmZjc9IBmAJBVV95cUxNT0ViUjdQcHdpUTctY1FqYUw2Umx0WTJ4dzJ5d1BSZmNKOFJiMDRtcHpSNVR5ZFNXbXotaWtLYnFDSXFtVVExNUJQRkNiWkhPSmNIZEpaNUJtV1VNTkt0c3RXZ1JSemVvOE1yNmFsb0RTeG1IVkREWVB0czdkR05rY080UDdMbjlfbFVHbnVDMmVwUkEtVTR5bzNKNFNSaWFWUnFhbW0ySVNqMGR4LTN2ZG5zbktyZnpVb0V4dTJwMmJQdHhhb1pIaVQ1RTFUSVFCbkJoNWljdkVkTk4zdjU3dVQ5ZXRvd0prXzNvZXB0bzU5TmZRMWRmTEotekI3aDRfMWFfM21RcFM4VnZ4WG01azgtOFU1TE5u?oc=5",
+   "published": "2026-12-17T04:34:53.000Z",
+   "cat": "fed",
+   "lang": "en",
+   "impact": -1
+  },
+  {
+   "title": "Harga Emas Hari Ini: Antam Anjlok Lagi Jadi Rp2,483 Juta per Gram, Harga BSI Gold Ikut Merosot",
+   "source": "AFU.id",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEQ1WVJUbXRlb05VTkxyNllVVDk4NkVqYXlIMDRXQjF1U0JBSTVNcFVwTHBvbldzVDdtYTcxSTRWOWhsa256TndOQjNfREY4MGl1YmZPbEFWTE1OanFiekZPa05ZYTFOZTVYVFk1cGYzTjNMLWMyeWFUUXN3VUlNZXdYS3R1SlNpdzd5MzRHZnU5WTRlb0dCX0lMTHZaWHduYkFkUnE4dk8tREp1cUVrek9WYm8?oc=5",
+   "published": "2026-12-17T04:34:52.000Z",
+   "cat": "emas",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Harga Emas Pegadaian Hari Ini Kompak Turun",
+   "source": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZSzBETDdxWWlfX0RIWkQ0b1RYVGQzbmxnOU5HcENVWE5OeDNONjZ6QkNNNnp4SDNtbWVacVhrMlJ4N1dMajdNVk9iODlfOEplWkVN?oc=5",
+   "published": "2026-12-17T04:25:45.000Z",
+   "cat": "emas",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Pegadaian Turunkan Harga Emas Galeri24 Antam dan UBS",
+   "source": "cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaWI3XzE0UkZOYWhMamNoTnZSOTNabk5lQTZTZFA1ZFIzRWJqc3FaNFZEX0YtLUhHSTdkMXdTSUNNeFdxTzczb0RrZU1mZ2VIVzdvQkhTd2N0TGNlYThJaDlodHMzMHpNMl81T3J6TnU5a3IxbG1QYW12Y2UtbjlyZ2ZsN3JUbnFMcWlN?oc=5",
+   "published": "2026-12-17T04:24:00.000Z",
+   "cat": "emas",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Kecanggihan Rudal S-400 Rusia yang Ingin Dilepas Turki Demi Jet F-35 AS",
+   "source": "detikNews",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDVSQzd1WmVuMDRPU00xX0VtWmJ1RWR2RXBiVWxHTHFRLUNPM2I0Wmp2dWpUcHU5TEplRktzRmZnVzJjX0VFeEVYcnVuQzR2MHctWTZVaWoyaDFPYlVseEVhSE93Vkx2aVNOYnlkcFFpcHNKa1hURG5vdWRFNl9HR1BZUHN4NGNhMm5qZUdDc0c5V181Uktqalc1QzJHZWlhQTVON1Q5VmFHcmJqazhDM2ozTU5fcWpjS1HSAb8BQVVfeXFMT2szYUNFaVJoeGk2TXVublptczltYmhwR0E1eEhMNmZ2bTIwR1VDTV9CYVhsMjNiYm5ONzZZMmtzazdQVmhJZHQyZll6RXBmWm9XX0JpY3M0M2p4Mm5oM3pETV96SzV3cGJzN1hLYWVZM1dZbXNfaG41S3hYZlBwdndmNlJqREpfSS12ODdQMWV5cGVMT24wWDFJelZneGdRMV9NZ0JIUjVMQl9uODBveVNOTnYtdTdWMkd0ZjJNdG8?oc=5",
+   "published": "2026-12-17T04:22:19.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Iran Minta Ganti Rugi Perang ke 5 Negara Arab, Tuduh Bantu AS Serang Negaranya",
+   "source": "iNews.ID",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0M2UU5mVncxcUFSdFd5bWtpY0d3c1o1azR1TV9EamNEN1VPVS1jOUt3SVA4WFZRREtHS1pDU0ZjOGJMQ1pCUnNnMFlqdTAxRzdDZnVRZ2I3ekNZYXVEWFNtWk5qclZWWVRSeWY2QUlKUFkyVGsyM1dSbHRoQWJma2c5ZXRRRXJkZGg0YVBYc1NoYVJqZGU2MVNCUV9lUThfZmhMRnVaLVBvcGc4TXcteG9ZV2s4dWZm?oc=5",
+   "published": "2026-12-17T04:22:00.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Harga Emas Antam Turun Rp 25.000 Jadi Rp 2.458.000 per Gram",
+   "source": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jLXRKUVg1T0dhY1hJX0p1WHFpaXc1Ujk5Z2NMbzc5RE5mWUpYZFJ6X19UUkdET0RhQkhVQzV6OVR1RHB3a1lZVnVBMVJwRjJnYkZR?oc=5",
+   "published": "2026-12-17T04:20:47.000Z",
+   "cat": "emas",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjhKbUdtblp0eWo0LWc4RC1GZ0d6NHZVYUhfaGxrbnV3WHE2SHRmSXF1M25VRGt4aXQ1by1rTWtyZElDcmhzeVI2T0dXcFFhcGFJQlM1SFFic2xZazBXb0h6YVhpcnM5czJGZHR2eG82NERERE5XVEVRa2VZblU1NTh0ZV9IMUhDNG52aThlbWtza2ZvdXpXZDJTQ2NLUUpxT1d5ZU5keHEwbE5KYVpsZ0piZ1AtSERmeHFhdUZNVXlBSS01UmfSAcsBQVVfeXFMUGlMQm84Tlo2QUFJUjIyczk2RUpkVks2Wld2TXppUm42NHJubUttcWVUTXdMT1NjdFN0b2IxTVVRYm1jckNSMHhCeEd5MWhJMXdzdVQyUHJjQWNXRHZ3dXYydjNtYWtpR3hEcUlrWW11VGdiYzBQdlU4OGZpcVZJN2NyRVA5SC15RDlZZDZKckNDUFhjRXpSNGxaOVc0YXNmTXpvdUZjaGdXcGRVUnZHX0JTRzNVZHcyQ1B4eTBFVnhxV1JFbTFJYzF5NVk?oc=5",
+   "published": "2026-12-17T04:19:26.000Z",
+   "cat": "fed",
+   "lang": "en",
+   "impact": 1
+  },
+  {
+   "title": "Berita Terkini Harian Rudal S400 Rusia Dari Turkiye Dialihkan Terbaru Hari Ini",
+   "source": "Kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBRmRDaHpzQ3dQbnlyNkYzYklzLTU2U19DNkFJTjlqdXIxWE84ODZBaGtWTktSOHdMbjVQQmUzX1haOFAtUDRRRTJFc0dWcTNzZUd6bVVlWUVmajdGNnR1YWhDWEw5a0w4NzNKM25GVXRSUWh4?oc=5",
+   "published": "2026-12-17T04:15:32.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Ada Ancaman Serangan, AS Keluarkan Peringatan Perjalanan Warganya di 3 Negara Timur Tengah",
+   "source": "Koran Jakarta",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdi1zX3Job1Q0dmhudF9OQllFam5oM0E4Rno0d3cyNkFYaTNNVzkwdEhOLUw2S3VnNkZzMDYwc2FIY2I3MmJYYXJhQjdlSmxQOWFOYnZhWmFENVdFWWlaX1FFaVpQbTUzRmU3TFVwQUNKdFBzeDFkTW8ycTlZdHZYMjBRS3d3WVFPcXdjeDF2Z1NBR0pPQklmaEd3VGFhODFWalR6ZnZucUxkeUdPWjdUdnhDM3lYVXA3a0xxNENMLTlreEVo0gHKAUFVX3lxTE4xcmwwenQ5MlRoenpMYVBidFo5dW5tVngtVmI5R0VKdzNKZVBSNTRjeW5sMjh0REJycEc4aWRkaGZSX3M4ejFDOHFvN3RDZTBPalY5VXRLYU9OQ0ZoX2JKUHFYdkc0R3l3TGc5bXZfY2xxQ1E5eTJvY3dLUlVubE84V0NldlBQcXd2ckpFYnFqU010TFRLMzRhaHhSVWVoQ083STJFaC11NEQzOEtKZmUzaXBUbExYNXlNbVlJUE11aDdNZHZRSWdqUXc?oc=5",
+   "published": "2026-12-17T04:15:00.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Alasan di Balik Turki Lepas Rudal S-400 Rusia dan Beralih ke Jet Tempur AS",
+   "source": "detikNews",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNklSci1rdXZOTjRVSDJHMHk2dUFFUDZORnZ3b2NCdVQwWHlYeHhyMm5KcWFTNGF1VlJMY2xvTk1YRmp2UU80WDNtSFhvdGhIOUdfMlZnejRleHhNb1UxZTQ4dC1GUHV3NWNmZjg4NjItLXppRVgta01VSWJTakQyMWowMFZHRW5RbzBfWUVBWkltaXdmZXhqMFNWV3VKRGZrWWNFZUQwM1I1b1hIdXlXelNGcWlnSTkzOXE5b2RR0gHDAUFVX3lxTE1DWXhrTElsUGp5M1dsdmJobGdWR0JGaUxwdXowUERqVldVdURBdzNvV2JFdk5KSU9oc0Rob21YVzB0MF96dkFVSXA3WGpaVklUU3hvLUFPQk9RRDlsbnJIdzBjSWZYZUlDQzVkeC1LYnkyME1OR3JaUm9yQmlSenJJTWhEby1lTkxjUzlxOHhVRWNKNWd0WUVvV1g1M0taemtZZ2xwdDF1WGlmLU9pcUUzRkhaQ1hFaTRvXy1HaTZaYzYyVQ?oc=5",
+   "published": "2026-12-17T04:14:57.000Z",
+   "cat": "perang",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "U.S. Dollar Index Today – Dec. 16, 2026, 11 PM ET",
+   "source": "STL.News",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rMVlMU2FhQ1pDakFDZXNtWllpZkJFVF9SeVI2bWM4VGFGNEUtUm9pNWF1aXdyY3RsZUpHR2FvX1Z0R281cGRhRldNU19od1RfUHRnMldZX1YtTzlub3MwUGtxbUdLMWFHMTF5aHIxYXBGdTFRY0pMdA?oc=5",
+   "published": "2026-12-17T04:06:04.000Z",
+   "cat": "dolar",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "Rupiah Tembus Rp18.435 per Dolar AS, Kenaikan Suku Bunga BI Belum Ampuh",
+   "source": "rmollampung.id",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFZJT0xWLVZQcXFKWWhpQ2w5N1FGWENvZDJjZzczdjR1b2lRNmhvZ2VWRzVpQzRnYnFucjMzODY0VTIzMnQ3MTdYUmFFejFuaURFTFJoaWdVMlNSSlQ3S3YtUVlhSkZqVFRHV0JTMkJBRXZEVVEyeFkyNEx6aE1TSTVrelNLaHFVZURZcFZMOFJucmFOa3FEM1R3QkRmQUE?oc=5",
+   "published": "2026-12-17T04:04:23.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Harga emas dunia anjlok 1,8%, dolar AS dan yield terus menguat",
+   "source": "IDNFinancials",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDlZWmlrcmkxWmFNa3JEb1JkeEFwZzdxZVlYZkJTUElIOWctRC1rSEZucEpORExOOThQalEtb0NiUFhGdDUwMHJqcWxRZEc5WVJOdXVHN2NMcHkwNlNqR0VIOUFhbTc0Q3VHVHpuYjg2V2I4M0VIYXVtVnFUZmlIZFV3WklvZW9WcXFpNDEyVHV6SXhDa0JCbXBYVjJoSllzU0tIY3cwaw?oc=5",
+   "published": "2026-12-17T04:00:00.000Z",
+   "cat": "fed",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "BI Prediksi The Fed Naikkan Suku Bunga pada Januari & Maret 2027",
+   "source": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOE9VR21VQ0VxUTMyVlI1MzFSUkhZZzVfMTJKRVhDY01IdmVvc3R6dkJ4di1ueG9yWWo3Vy1ONXRpVjRQR0lJQjRtbW5qQ1BhN0FEVkJ1c2tDMkxOM2VSR0pDNU5GZjFEeXQxaDlrdlo5REl4b21qVlAySGNjQTRsS0o2UFhLOGFWT1h0SE5yYlZ3UDlIY1BtNktiQnZTdmRySmdqWllJQ2RKTXBoOTBSNXVNZ0FUQ2hfTUtQQ2dDQUFTZw?oc=5",
+   "published": "2026-12-17T03:59:24.000Z",
+   "cat": "fed",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Rupiah Indonesia Tetap Dekat Rekor Terendah saat Prospek The Fed yang Hawkish Dukung Dolar AS",
+   "source": "www.fxstreet-id.com",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSlZtMWVhbDhEMnZ0Q3pwckFmRldTNlc5dzZhUU0xaWQyRWktS0ZLVnlfZDhteU9PTVpfak1scUx4ZER4UGh5N2hnV0VkZVptXzUxb1hPQVRRVi12Y0ZZZVAzWnI0QmZzLWt0eldxdVlRWFFOUFNQWEtZSjFCbVRjRVVkR1BlTU4tYVNPYUJpaElld3ZRZ2Fjamk5YzZpTDB0NWlNUl9tNElkdUF2bFo0SENlMzY3SHVrR0ZNZlhyZ1c4cG82eXJBVlZCYXM0ZURRSDQtRkppZVNnZS16V25TV3ZLNGNWdw?oc=5",
+   "published": "2026-12-17T03:56:00.000Z",
+   "cat": "fed",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Rupiah Terpuruk Rp18.430, Mayoritas Mata Uang Asia Menguat",
+   "source": "Nanovest",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaF95OVFMUDNZaU9TUlhEbGhrOFQ3WXF3QXhTdy04ZmROVTkybXJhd2hQT3dUTFI3dnRhbzRkTTBieVM4ZnQyS1ZldzhfRjZ5LVVHWVViN1R1ZjVIQ1VXTWxFWkpTeEVQUW1IclZTQkU4MXdPSi1zSk00LUNrNTJlbWdDeDdmTzJpMXp0Z2R6SjZZY1BoWFV4a2J1cFpyd2VGU2c?oc=5",
+   "published": "2026-12-17T03:55:52.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Rupiah Semakin Tertekan ke Rp 18.416 Per Dolar AS",
+   "source": "BeritaSatu.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOelVMUE1YdlZhTzRxa3pKek9TeTY4Sm9WMWc4eVVNQl9vS1hGZ29oR3Faei0wT3c4dU00aHUyWS03TUN4NGpDamJ2TENmekl4SnBvTjRTbF9wMHE5Mk5aSnBQTWVVXzZINU0xamZ6SkctcVJXNVlSX091X3pLZkJtOTVLMXkxMTFqVUY0NFJRaHRUVThpY0E?oc=5",
+   "published": "2026-12-17T03:44:37.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "BI Naikkan Suku Bunga Acuan Menjadi 6,25 Persen",
+   "source": "cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnY3LXpQa3hSb3gzVC1XVzVMMTAxVjF0WEJmeFV5X2dNZC1lOG1aVGJ4Rlo4UVowRzA4YnotT0Itd2h6UW85VHpRZUZmc090YlVmRGJiaTcyODNlTVYtM1FRa1FubEFCd3B2ZGJiZUlHODBOQ0FxaXNTLXc5SzRGM3o4UQ?oc=5",
+   "published": "2026-12-17T03:42:58.000Z",
+   "cat": "fed",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Rupiah pada Kamis pagi melemah 13 poin jadi Rp18.417 per dolar AS",
+   "source": "ANTARA News Sultra",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmdXNnhOeDhLWWQyXzl6SUVDdWstZU5rZzVxcktHdmZvYXlzejJTandsZGt0bUhHN0R5amhtLTE3RzRoNkFDQk1GUDZPZkdIenZ4T01CYnZaZ2IxalZPZXA0R0pjX2FOVm9uU1g1TjBIRkRFZ040dnpBQVZWM2tRVTBZTC12SjRKZ3lyRXl2d3lEY3pEU0pyVF9SalhYUTZMUTNRSXp2UVROaFNp?oc=5",
+   "published": "2026-12-17T03:42:45.000Z",
+   "cat": "dolar",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Airlangga Klaim Tarif AS 18 Persen Sudah Final, tapi Ancaman Tarif 25 Persen Masih Membayangi Indonesia",
+   "source": "AFU.id",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWlU5Z2ZYTEFuNllXaEJEREt1V2ZVX0NpdXo5Z3pDaTE5OC1qT2ZrbHFIWnd3aTByVUZCUExXR2loUFBkZ3ptRWhQSU5RMTVjM0J2QVB2ZUtyaFdFN0d1WVJlNEt4MVBYeTEyaHY3WGFxckhSVmN5VW16eWlLUnFNZnpUQkN4VU84THdOSzYzMFpkam81NE5yVnppdTdweWdhWjVWSk5ydTFOaWRiQWZFd3NDUnRuUDBkcS1aekZSdks5RTA?oc=5",
+   "published": "2026-12-17T03:39:49.000Z",
+   "cat": "tarif",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Dow Wipes Out 2026 Gains, Falling 1.62% as Hot Core PPI Fuels Fed Rate-Hike Bets",
+   "source": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDFNQnBRY2tSSXhVTi02bUVBNWhhQUg1ODVSVDNKZzBHUkV2Y29BcWtMeGw4TWxzcU10bHJ2OHU1dWVkNEVXMlZ4OV9ZcEF3OEdHQ0M0Vk5HdUpkVGoxLWh4MVhIRnktTmtFdGJTZ3Rwc2JmUDlpTDJBa0R6cTA3NlY5ZmlXbEJzT254dGxoV2U?oc=5",
+   "published": "2026-12-17T03:38:29.000Z",
+   "cat": "fed",
+   "lang": "en",
+   "impact": -1
+  },
+  {
+   "title": "With the yield curve flattening, does this mean the US economy is about to fall into recession?",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUQyV0pud3hKc0x6T2ZjRGxfTjhNVEJMcWFIS2EycDkzV1BtbmtTU2IzV2FDaEl1Z0R0UlFNSFhWdGFMS2dFRE1fbk1tTXNoQVFNX0QxZDZYZExxbFFiMzdXN0NsaDB2MWUzZmpYTUZDOEI3VkNjOVlpaDZ2aG9QbnAyakFCSEtxb2lnV0hORHlNeWhyZHJkeHJ6WVZyOGtM?oc=5",
+   "published": "2026-12-17T03:35:02.000Z",
+   "cat": "krisis",
+   "lang": "en",
+   "impact": 1
   },
   {
    "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027?",
    "source": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1RVWWotNFQ2a3pOS1AtaGpWaXNwZW1fd016bVlvNUZabFc0dlhlTFAwVTU0Mzh0U0FaQVE2Z0NtcVFPNzdYcFl3dTBQQ2E0VHVaY29zSlU5UjJlNUJReVRyb0JpT3BKWndLSVVwcnRaQ053cm9oNlQ3WnY1Q1kyQl9sWnlpVzFLeFNzbG9fOVNEMW1IVFd0XzFTN21UQlRvLTY1ZVh5MGthTXVXYW94NnRQaUFwUFN2YXV3V09oTXJrN0N3SXc?oc=5",
-   "published": "2026-12-16T22:13:00.000Z",
+   "published": "2026-12-17T03:28:00.000Z",
    "cat": "krisis",
    "lang": "en",
    "impact": 0
   },
   {
-   "title": "U.S. Dollar Index Today – Dec. 16, 2026, 5 PM ET",
-   "source": "STL.News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qRThqOFQ3V0dMNkpYSUl4amtxc1o4cDQ0RWpXb2J5bGxtTkgyQ2NyWFFjVWQ3eUhGTUVWa016aTN3WDJFX2k3cjJYdEZfNUdETGJkZmlnWXVKS1hUNExmeXV5dFhyRzZIanBRdkNpcXJQZHo3VGxZ?oc=5",
-   "published": "2026-12-16T22:10:51.000Z",
-   "cat": "dolar",
+   "title": "China dan AS Berbeda Pernyataan soal Pembahasan Taiwan dalam Pertemuan Trump-Xi",
+   "source": "kontan.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmFkRVpXY3B0UGRiMWE5S0o0QjFCaFRONmxVcmlmYTdMUVk1emk1VUJrckFFS1BRRnNxWEY5OFBmVlhXcW1scklNME5vcmwwQm5meFA2bEFxTHp1OEZIb0pzZmlVaW4tSV9GeHhBekNyNFdQUnR4aVQyS0p2NTFITTRMajVMbXpvSEJ4RWtUTXZyZ3FFUGNINGFKRWR1UVN2V2xGQlFZVmFWTk4xZU1kUWRVZWlaaDU1ZTZz0gGuAUFVX3lxTE9uaDhTNVNlSzlHV2JjcXlzYUVReHRsY0ZyR1dNSUhmY0s3T0dQWkdTV1k4YmR2OW5YY3BvZWp5Tk8wRUt5MW9Nb0szMjVUZWd5ZWE1TEZKZmJadnlPYy05TmhNcThvRVdYdTBvNWZsZW5JQnBHT1ZmSE5kbEdCS083X2FDUGhJN1hEQ3h2YWdqQ3ZFRHB5ZWprQUF3S2xhVVJkQ3QxX2NDM2xCalAxQQ?oc=5",
+   "published": "2026-12-17T02:01:12.000Z",
+   "cat": "tarif",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Will Trump's 50% tariff on Canadian cars start January 1? Carney says there is no deal yet",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDZkZU9na0ctSWVUWEpGVmRjdG1na3BwZUFjb2hGSkFQYjZ6emFhVEhhM2VjYVM0ZEIyYnpaOWc3VGVwYUdCZXp3ZVRFRWFLa21SaFdvR3Q2Qm05ckFCQ1hURUtoTUtCSXlMdy1wcklRR2N2blBrUDFHemo1elBJUmxpOFoxMk85cW5xVDI3TGJfOTJYOW1sdHpYcGt1SUF5Rl9lN2VQS2V5M0tGMXh6S1pkU0l3bVpm?oc=5",
+   "published": "2026-12-17T01:50:00.000Z",
+   "cat": "tarif",
+   "lang": "en",
+   "impact": 1
+  },
+  {
+   "title": "Australia’s RBA sells 36 tonnes of gold for AUD 7.2 billion",
+   "source": "CEO Magazyn",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uZF9oYXpwMVlKUmhlam12dGRaNThiYndiLS12eFlCLUZ2Q1ZQLVJoZG8xam40T0FMTWJhZGtibGlaU0lZVmhpWnpiWDlfSjN5Z3pBLS04M0N5b00yMjI2a0Z3?oc=5",
+   "published": "2026-12-17T01:41:41.000Z",
+   "cat": "bank",
    "lang": "en",
    "impact": 0
   },
   {
-   "title": "Nilai Tukar Rupiah Terhadap Dolar AS Hari Ini Kamis 17 Desember 2026",
-   "source": "Bisnis.com - Market",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdHdrQ2pCYnh2Mk1mdXFtamVkQnBWbmRvcTFOV0ZraFQxaGxlUFVNV21qcC1xWG5wYk5ZcUZUWjdaNm15SDlIUnVjM1lWbm9KRGxvdUFuelRwMTYxMmo5dGM1VUFDMDdHNDRvX3A3MUZqWnFqcklUQ01hNnBJb2hKd3c2RThVODhmcmNFSEtWQUh0dV9NUnBMeXhTaHZFNk1sS0l6Y3FyZGdDMXNKZFNiUW5OSHY5RTRVVWJV?oc=5",
-   "published": "2026-12-16T22:10:00.000Z",
-   "cat": "dolar",
+   "title": "Dengan tantangan yang terus berlanjut, mungkinkah inflasi AS tidak mencapai targetnya hingga tahun 2029?",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTl8tQUR6dFRBMUVWcFIyeDNUUlgzNVdpdk5JUk5LakZNZEpxNGpMVERvMW1FSFZPQkZjZmVaVGdmYlhsLVZXV1dhc245TndQN1JTejdMZ0R6T2g3MEpkOFJpWDItc0JqaWpXMUJLRnYySF9mbEYxTG9HUGllUGwwSS1xY0dLQVlOaXV3RFBraW14bHVqV1NpbzFXN0VNUQ?oc=5",
+   "published": "2026-12-17T01:25:50.000Z",
+   "cat": "krisis",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "India’s Forex reserves reach record high of over 728 billion USD",
+   "source": "News On AIR",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONUYwREpCajkxR2U0a2ZwdUlhM2dfRVZJZEpkeHdGVUFrc1VQdV8xSEk2cGJQY0ZQbnRkTnJSU3NpZmVnZ2xxWTBYdzVrOXNsUTkyb3dEczZPWUlWdVZvTTlPbDRWRjV6WFhFRzJmUDFUZmFMZFctak9ySkdpUTFRbEM5Ri05Q3hZRXV0Q2VLaEJ6SFE?oc=5",
+   "published": "2026-12-17T00:54:23.000Z",
+   "cat": "bank",
+   "lang": "en",
+   "impact": 1
+  },
+  {
+   "title": "Harga Emas Antam dan Buyback Hari Ini Turun Rp25 Ribu",
+   "source": "RiauAktual.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmt4SGZCS0tCSUtzRklxMVQ0a1VyYkIyWTZPYVMwY1MweUdWTnZ0ZVZKMzI5dVFwWjRVMnM1N09pOHdKMXpOUEZQeFJ6bV9oQ09tYnJOem51bU1jSnFENlIxNWJCcFhnTjd5Z0t1LTJCM291R29oV3VUcGJaRlBvTzJFTnViX3ZuYWJGTFJweUVrejh0QTNkMElxb9IBmgFBVV95cUxNdVZTUXQ5d3M4QmxFZmY1YzN2cWwwRDdvVHAzd0ozQlc2aU00dmV2LWZGVGFYWFVxNHJMVU5LZ3U1WVpTVmZYbXc2a1Q0aHZ4aWprMkpzU29ubWc2Z3hYR04tandSTEdHM2ozWjRteXI1YUNaSVRBSVVmMks5NUlPZlp5ZEc2TWtLUEVaWkFEaUM3S0U4dGk5RXJ3?oc=5",
+   "published": "2026-12-17T00:44:00.000Z",
+   "cat": "pasokan",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "White House confirms temporary 10 per cent tariff for India after US Supreme Court ruling | Akashvani News",
+   "source": "News On AIR",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUVtOUxmV0ZtMHh0M01NWDRQN0ItVlNBd3ZvZVI0bUJLRnEyT3p2Xy1Hb1N6ZDdmME1LVUt6NzRkNzVyTmdydGxQS3VkSm5iTWY4N0JOWThfLWw0Y0VxVkFDSTZrSzhSZHNiZFZpQmVaai1JOUFqQVQ2MmNNREVRTGI2YTJ0NmVYY1VPSHNoc1g2bWxRU01jMFVtWWNtMVJpWXFMbmhWOA?oc=5",
+   "published": "2026-12-17T00:36:51.000Z",
+   "cat": "tarif",
+   "lang": "en",
+   "impact": 1
+  },
+  {
+   "title": "Trump Couldn't Bring China to Heel With Tariffs... Japan: \"Xi Jinping Holds the Initiative in U.S.-China Talks\"",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwNVh2eVhzYWF0TURmdVd1Q0tRNlhlVV9ieHc2RUtscDFjMkxNMlVVRnJrS2d3cGc5bHBteV9NZkpfajN2dFBVQm9yRU9reG1vUlY2UXJFTVg?oc=5",
+   "published": "2026-12-17T00:31:11.000Z",
+   "cat": "tarif",
+   "lang": "en",
+   "impact": 1
+  },
+  {
+   "title": "GOLDSTEIN: Does Carney even want a trade deal with Trump?",
+   "source": "Toronto Sun",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRjNNMkFLR2VEMVpSbmxRMWFLTlJkaW1EQl9xQ3JfYnQ4Z3VXRnc5ZTRjQnpoWWk3X29qUFlTTmRUeDNXUFM1cG5KOGt1LXNhY2ItV3BfSGx1bDdRbWlnOHNfbnlXRXc1NWRjd2x6SDlHd2FHTElHQzdvWERUSGhxVkZ0SXplR2JGX0tCcWhzbHZqNTAtMHVCcGRLd2txZw?oc=5",
+   "published": "2026-12-17T00:20:10.000Z",
+   "cat": "tarif",
+   "lang": "en",
+   "impact": -1
+  },
+  {
+   "title": "Penyebab Harga Emas Antam & Buyback Kompak Turun Rp25.000 - Market",
+   "source": "Bloomberg Technoz",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaGlnS01YU0QxZFNrVERDdWZvNHB1TC1YaV93ZnNfUFZ3bDlQUU9lVlg1dXljeFRrTnpnNDZsMXN2ejJlREhQRWVjcDlodlZLV1FNZ3YwQjhyRDUxNFpUcVh3UkswVXJ3Um5WY01yeXppNl85YXl6ZU5wUDdUMXEyWjlINUtodXU4UG43TGZhU19qekV4c3FaSy1fNkxleGV6S0R6NzBvX2ZOSGhLLVE?oc=5",
+   "published": "2026-12-17T00:19:17.000Z",
+   "cat": "pasokan",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "We want enough bad news to tame inflation, but not enough to derail the economy, says Jim Cramer",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5PU2dtUGRnU05ESHZqZEhYMGJxaUhlQnRtdk1ObkpLZWpqV2lfNGFXaE9vSFpMWGFQRDlsel9XaDBaVHlWRDYzZWxLSXhfSl9XTEdESWFId2tqSDBRMEJmYVV4ZHNpdzZGZGhncTlPRzJKTnE2VTBweWs2bWlnZTZ3TUxOVFdmU0lxM3ktYXR3QmRKeU8wYy1BaUx5OGRJTlBpSUg3WV9VX2d6SmM2bkhFVGtZMk9pSW13dnI5VzQ1V3cxMHVISHF6NXBCMGJBSWlz?oc=5",
+   "published": "2026-12-17T00:18:34.000Z",
+   "cat": "krisis",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "G20, Ajang Trump Merangkul Negara-negara Tetangga China",
+   "source": "Kompas.id",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFZobzJrNGFweG1VSjdCWWh4T3BkT3hwZTFXMXBhcFNra2JvYlJGMVpTQlpsdmQtQUJmNEZsbGhienZtVmZleWR5WXBsOW5qRnVQUjlNMmpnVGJ4cTljZTFfNmVYWm5pekRuOWFQU2otR0tCd3BhSHR2WHp4YkVEejlmTEhTMVRSYWw3RQ?oc=5",
+   "published": "2026-12-17T00:12:58.000Z",
+   "cat": "tarif",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "‘No One Can Tell Us What to Do,’ Carney Signals to the World",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajEzY1hNbzh1TGI5cF9ZdWZOM0hHbEV2bm4yYmdSYmFQVTRzYzd2dDBfYlM5MEpXSU1uN3JHdWtPVnltSS1HQlpQMFlKZ0pyWWdwX19saUlKYkVnNl9PRkg0SGttTm0zVUtlZF9jVDhTSWFlcWtac2E5VnItRzU3MkNvbw?oc=5",
+   "published": "2026-12-17T00:08:28.000Z",
+   "cat": "tarif",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "U.S. Approves $18 Million Investment in Cuban Gold Mine: Key Conditions Unveiled",
+   "source": "CubaHeadlines",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfNXhQQTJXYkx3REYyUENFMXgxS3ZQcV9aOERITlFfRHk3RERsQm5fd1hDWVc1RFo0aTEzUkhxVXN1S3puRXJlLW1pZmxpLWoxYkR0TjZzbm8?oc=5",
+   "published": "2026-12-17T00:07:52.000Z",
+   "cat": "pasokan",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WMDFlX3VwbDZDWXRZOFBhLU05Skp5em5KbzlQZlhLMUJOSmd6X0VKYTdxM3hGNFV2OVlKVlpaNDdQem1fa19PMHBiSW52RUxKOGJQU1FLOF9wdGc?oc=5",
+   "published": "2026-12-17T00:01:02.000Z",
+   "cat": "tarif",
+   "lang": "en",
+   "impact": 1
+  },
+  {
+   "title": "Bela Jensen Huang Kembali ke Nvidia, Trump Bawa-bawa Krisis Ekonomi AS 1929",
+   "source": "iNews.ID",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkwwZG1lX2MwdkszUkI5Ml9pbE9hZU90bXN0ZHJ2SnJRTk8tWXFwSkUzMUdBaV9xOXVfT1RfUnVpQXBDRkZVUEFEZkVlRWZiRUlhUWpWU1VnaUNUUWhIYWZfd3UzWmUtWkpYYUhOZ0hXdW81U0xPcDdrcXZBTzlZM1ZsTmFNR0VrSi1fZVlDR291aDBvREVmRF9yWFAtUUZ6WHJYZlNNeUpaNkYxX2ZDV2pwdV_SAboBQVVfeXFMTlpZbnJuRFotcTMyNmpERXpfQ1gwV2l6c0hFRUYwOEZEY3pmTDNDbnZVRld0S1hGVTVJMHNpSUItTmFVNmxBNU9xZE1rWlZNaW1JQnRTcTF2N0toa1VsbWdnLWlSNzYxLXlsM2h3SElqNUVtaFl6WXdBenNMRDI1OFIzRXBqb2c2VGxXMVVVaEUwdXdyTE9fS0VNTDFwRDJtOVU5SlRFRVNTTWJaWUFQWGJ2SDlXUHJVRFRR?oc=5",
+   "published": "2026-12-16T23:58:00.000Z",
+   "cat": "krisis",
+   "lang": "id",
+   "impact": 1
+  },
+  {
+   "title": "Poland’s core inflation accelerates to 3.2% in November",
+   "source": "Warsaw Business Journal",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRTRPMUxQenl4WTNiZGU3c0FfN2tPaWxWZzAwTHc2OXJnT0FLZDE2ZDd4RTFFMTJjRWpGaVFqakNfMGZJUFpPbnB6b3hrbEdOWDFCallDejlvRlZQd25udWJFcnEwOG9JSXhUN1Fjd2FPZlFvSXhjYjByYmRtQW10MXlaZnJWcGtsbzNhWg?oc=5",
+   "published": "2026-12-16T23:52:22.000Z",
+   "cat": "krisis",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "Wanita Claudia",
+   "source": "Kempalan.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uMDZRRVNkVFdWWFVaT28xZ2s3QW9CVTVERWtTc3dvX1VrNEFuXzNBZ19ZYnZaUUtsQUJHUy0tRFBTbnhiazY0TEVWeWw2eGJuZEtNTzFkbVAzamc?oc=5",
+   "published": "2026-12-16T23:49:08.000Z",
+   "cat": "tarif",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Gold tumbles to near $3,650 as hawkish Fed bets pressure bullion | FXStreet",
+   "source": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aa0NSaDJuMjNMdFhLVVRPeV9xWmVKWXZiMldxRl9ZazlYR1N0b3RlM3FIXzlBNlRoNVFEbzBQR21hb0s5VVRUVkFLUHRRclZJVjEw?oc=5",
+   "published": "2026-12-16T23:47:59.000Z",
+   "cat": "bank",
+   "lang": "en",
+   "impact": -1
+  },
+  {
+   "title": "Couple loses court battle against Victoria's largest gold mine",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbVJXQ0JGTWFuZDRLeFZxYkw1Q1VQTTJIc25nN0o4SUFqQS1LTTFWOVVic213cGpRMUZZMmd0LTYyaVV1RWFOZnQ0RGZNa01KRmhfZTJIYXJBaFJyZ2pVS1FQZ2FlenpBMFZUNWxobVF5aXB4b3BSYmRRQ2FmaFJGMTlveVZERG1QTUFrVEFR?oc=5",
+   "published": "2026-12-16T23:46:43.000Z",
+   "cat": "pasokan",
+   "lang": "en",
+   "impact": 0
+  },
+  {
+   "title": "Gold Tumbles To Near $3,650 As Hawkish Fed Bets Pressure Bullion - TalkMarkets",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1peW1JUFJibWhRckRhQThuMVVNMUlENXRfLTg3NV84NURZTnZwdEt2cHgwa0ZaMVpES0RR?oc=5",
+   "published": "2026-12-16T23:43:00.000Z",
+   "cat": "bank",
+   "lang": "en",
+   "impact": -1
+  },
+  {
+   "title": "Emas Jatuh ke Dekat US$3.650 saat Taruhan The Fed Hawkish Menekan Logam Mulia |",
+   "source": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kR2tRUnZjejFsRjNPLVBOSjF3V2t4a1Rkc2NKQjRPUEo2WHI1WGtPREdUbjdzdHZuNmhGbm12eEY4d1IyN09ERnpaZE5MajdkZlNZ?oc=5",
+   "published": "2026-12-16T23:26:54.000Z",
+   "cat": "bank",
+   "lang": "id",
+   "impact": -1
+  },
+  {
+   "title": "Bursa Saham Eropa Melemah Lima Hari Beruntun di Tengah Isu AI dan Inflasi AS",
+   "source": "StockWatch.id",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2FWY1BkWHZiNFZvcXFfNmRYSF8yUW9BcmRXX0N3b09fXzJ6T2QwTmhpalY0SzQ5QkphNlYwcnV0cjlaRUw0ZE5nc2VLckcwNU83SzF2aV9Fb0FUM3dkMXNfRm9DTDVNZm93T0RYOGh0VmlXVXpLNU10MWxCSnpMbXMycFE4UnJlRU5NWDkwbHl1RmV0c0JhRnlqV2QyMUZT?oc=5",
+   "published": "2026-12-16T23:21:49.000Z",
+   "cat": "krisis",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Apa yang Terjadi ketika Orang-orang Kompak Rem Belanja?",
+   "source": "IDN Times",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVndEakNMcWNKVzIwdWJtX1RQYV9sTjB2dUo2MHlRVTRRckppVndQNWtHcUZ0Q3djUFZyX1ZsZi01b2dUQlBGekhxZEVjdEhVZW83ZElNTGNCdlFLWFZHR3NrNGRpWHAzbkR3YmJ0OEM5TG00R2VIakgyX3NJQ3YyaFYweXFzV2hTWTFYdGhTaUJUS1ZYa1NmSXJVcEFNZHgtVjdYZkVkQ2RBNXNsQnVCTWRR0gG3AUFVX3lxTFBBeFYzcUlxbE5tOHowdGx2aExKWEV4ZEk4OUxuaGJERlpna2wzNG9oanhVcUdHSTJUeUpRRGpLaVE2TGJ2cVJFVHlNRDFkaXJxNEU2VDE2STBZcGV1OGp3UlVJV0RUN2Y3TWRuYWpNcmJadW1SN2lQM3lkVnY4TXEzbk5fQTFCSVZaWUhFeXltVXJwdk5HdXdtYTM0ZmtZQXJVVkxvMjZZSUJ4N3VJLVRWaEFTRHpMWQ?oc=5",
+   "published": "2026-12-16T23:04:00.000Z",
+   "cat": "krisis",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "Bitcoin Kehilangan Separuh Nilai dan Gagal Jadi Lindung Nilai",
+   "source": "MediaKompeten",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HRVBMTVZPbU1zcHE1dzZ1ZFN2TkRtWl9NRWVOb0JRbFlCbjY1Ty02Q3F5cm4zYWlKTktKc3ZKN2c4UG91X1JjSF9YS2tJR1BlWmNKMjhVU1dfdW1CQjl5OF85QjFhc0Z0X1RkR21zQUVLQQ?oc=5",
+   "published": "2026-12-16T22:42:00.000Z",
+   "cat": "krisis",
    "lang": "id",
    "impact": 0
   },
@@ -263,337 +749,40 @@
    "impact": 0
   },
   {
-   "title": "Euro Turun Menembus 1,07 dengan ECB Diprakirakan akan Menaikkan Suku Bunga",
-   "source": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOczRRbUNPRlViUDJZUkltZnc4aGJWQThrU2d1NlRwOVgzZmhFY2t3b3NVUDFPb2NlWUdzQjhmRkRsekJpSUEtSVBSZ3ZFcmFsUmE1YXhTX0lhSERNYjl5N3lJT0VKdUpJelk5UmxOU1VtOTdhcHVxYUlVLXRpN1J0Yy1yMERtQS1IUk9PNEJ3bUstNV9zSmdEM2l0bFUtY2FvRnFJaXFtQzU5QU9QQ0RDLVdPVURRSXJpN1pRVw?oc=5",
-   "published": "2026-12-16T22:09:36.000Z",
-   "cat": "fed",
-   "lang": "id",
-   "impact": -1
-  },
-  {
-   "title": "Gold (XAU/USD) Price Forecast: Bearish Momentum Puts Key Support at Risk",
-   "source": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT3VIZlp6WFhvRXFvaGNqTEJ5Zi1mQVRFQkJzMWt2dGJmVWY4MjlwRm5Vbm1kemR4UFlxNFY0d3hvbHhBWHRweEUyMmVpTmRKUDlTS1hqSXpKb0pMMVQtT2FSQmVHUnN2UUxwLTJHX2syNzRfSVdxVFJiZ0VuaFBzWGhEaG5tbXZUalNsemM1ZGlxeHNQY1pmcjZac1lrcllpQUlHMXlxYlR3ZUhyRW9Gdlo2VEVDdGZlbVJwSw?oc=5",
-   "published": "2026-12-16T22:09:21.000Z",
-   "cat": "emas",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "‘Give back the gold!’ Milei under pressure after Argentina sends bars to UK",
-   "source": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3Q5cHF3TTE5a1dnRnhJNmZLUlR0UjNOcmk3RFFMMzdIbmZ2MFBKRWNzeUstYU4xZW93ay1LazhnZG51X1hIZlZBc0ZrZWMwY0JXY0RJdEpUUGFMNDdfeVhYWXdWaG1YRElVa19zckNYb0N6YW5YenZ5dlpEX1JHeXRSRU1nbEMwVlowYmVSX2RnUG1seUwxN1ZGTzdseFMtX0E?oc=5",
-   "published": "2026-12-16T22:08:53.000Z",
-   "cat": "emas",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "100 Jam Pertama Eisenkot, 33 Syahid di Gaza |",
-   "source": "Republika.id",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeWF5Xy03LU1CbjhtWGdMQi14VFBVd3BQZnNvV1RnbTZ5UEJtb1BkOHp1U0hWYy1DSWpCdnBSTjRWdVpkVEd0V2p2U3NNc2ZPdDJlSDd4QWVQZi1WTWpmT0M5b1J3dTgwRGM3TGthVUV3UG5TSG9mYnlZVGE1LWlNT2p0Z2Y5UQ?oc=5",
-   "published": "2026-12-16T22:00:00.000Z",
-   "cat": "perang",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
-   "source": "marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWkdDRmhYb3MzNmpGT0RkQ3VwMk5LdlppMjNkOEJMcTJlNkgzVjJsb1NIdnphTG5UZWctNnVMSnZTeWpEa09CUEUtTndOLXdwNXF1eTJIWEp1T05xNXFfTURnU182dXkxZ0xsZ2hFVng2WU1YVkhQMGhQcU9KWmF4RnZrTXV3QzdreEtWandjN3g1YURtbk9icGZwTjl3WTR5QlU3OVl1bHppMUNPRGFMTmNBRWVVWlc5VGpBdlczeGFWUU4ya3YyaTMxcEF5bWtkVjhqRy14a2ZvZw?oc=5",
-   "published": "2026-12-16T21:59:25.000Z",
-   "cat": "dolar",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
-   "published": "2026-12-16T21:52:01.000Z",
-   "cat": "tarif",
-   "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "Dow Jones Industrial Average Mengakhiri Tren Penurunan Berkat Pemulihan Saham Chip",
-   "source": "www.fxstreet-id.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaThHX1pYM2Zudlg3YXVQLV95eTEwV1hPYUpPUXdNZXpYY3dvVWZscG1oZE5TdDhpTUJ1RE9najEwV2l1bVpIUVNreFJGT1ZTa1d2TEJyTklUOFFiUUVuLTVWdTZfS0JXVjZ1ellNa0xVY001bFJpYmNtc2F2OGNqMS1pTVdRQUdZVm9RZXc0TzBWQnFhQnktenVZQ09UNDR4LU5zZlpfSDYtVUFKVUJSaUY1QnJ3aW9QQTJzNC1ZdDdtMDZwMDBV?oc=5",
-   "published": "2026-12-16T21:50:24.000Z",
-   "cat": "fed",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Harga Emas Terjun ke Level Terendah 2 Pekan",
-   "source": "investor.id",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY3VIeVJmRUhjNFNtUFo4Z1l6OTFyaXVOVkM3aVQ0dTBiUmd5THF4U0lweUtsM3E5LU5TZW1nVXdHNV91REhUUE1CZW5UeTNLX3UtSFdrT3VVaWNzN0JiXzNnMUp1c0dncUVRVnhxd2hPdlBxelFTNkFKVi13V19GZ0JTYw?oc=5",
-   "published": "2026-12-16T21:45:38.000Z",
-   "cat": "emas",
-   "lang": "id",
-   "impact": -1
-  },
-  {
-   "title": "TSX closes higher as oil price rise offsets gold drop",
-   "source": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
-   "published": "2026-12-16T21:45:00.000Z",
-   "cat": "emas",
-   "lang": "en",
-   "impact": -1
-  },
-  {
-   "title": "Gold price falls more than 2% on hawkish Fed remarks",
-   "source": "Mining.com.au",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80VjRIOV8xbGpacW5EMFk5UW5IUHpJdEFwY3NzOTduWTBWZ09xZnlIQkYwMzViZzFrTzZQVW81SU96RldCaW9GY3RXdk44dEd4MUFfam1Cclh4ZVlSLXFKYXVQcU9KTHhmNTJUc3g4UndGVmFhal9JamtRXzBWWkE?oc=5",
-   "published": "2026-12-16T21:33:45.000Z",
-   "cat": "emas",
-   "lang": "en",
-   "impact": -1
-  },
-  {
-   "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
-   "published": "2026-12-16T21:26:00.000Z",
-   "cat": "dolar",
-   "lang": "en",
-   "impact": -1
-  },
-  {
-   "title": "Cleveland fed's hammack signals more rate hikes as inflation remains stubborn",
-   "source": "News 5 Cleveland WEWS",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWUZmTTFWUG1hN2NaMUdLcHhubXFfdjBhQWU2MVpBNHVBTldyMUFCNWF1bFVWN1N3eVB1eUVpX2oydWF5SnJTV3FJdDMzNWU3dWI5b1QtYm1DVXV4NzV0QnB2d1I4M2hBSm01Mnp4MTkwRS0tNmdjLUhVa2J2b2xod3dodDBIQm5vZmMwcVpfblVLSnFKZ2FkTXRjRTNPTWpnU1VrVW5BeVlWUWtzSUpfbXVqVkJYWmszUUpXRG1pUjh5TmtrMXhRV3l3VkdmcVE4WUdaZDBR?oc=5",
-   "published": "2026-12-16T21:21:48.000Z",
-   "cat": "fed",
-   "lang": "en",
-   "impact": -1
-  },
-  {
-   "title": "Ukraine-Russia war latest: Kyiv says nuclear material found in Russian missile debris in major possible escalation",
-   "source": "Yahoo News UK",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13Qnh4YUczWHlqRGJIVTNua25LaWFCSHdtZUF3YWJsNkwtUkFHaDlSWFc0TTVCck83cURXTGNMQi1odXA4eUtoU0xBWkxOWGFwLTZvdWdWeFZkZXVMb3Y1OGNiNnllNXNFTWttV19ma3RBV01tbEdCS3Z0dko?oc=5",
-   "published": "2026-12-16T21:20:53.000Z",
-   "cat": "perang",
-   "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "Trump and Xi Jinping fail to make trade breakthrough after G20 talks",
-   "source": "The Times",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXRUVXNXZDRlcHJncURJVjFrX1BWTE1jdHo2Z2FyWkdBNnZZYTRWQTdKN3A3SXlzV2ctRktMdVRRR0tBWUJ2YndhQ1J5SDQyLXgzcXhLOGhZN0t4VHo2Q2xpbGVweUlVUkVhZG9lTnZ6cUp2blFWcDZCcjhDbXc0cjVBSlczZ2N6bjF6YTN5TWZuaFRDYXgxV0VyRFNVWDZLdHF1THZ4bS05Zw?oc=5",
-   "published": "2026-12-16T21:20:00.000Z",
-   "cat": "tarif",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Tren Suku Bunga Tinggi Bakal Berlanjut ke 2027",
-   "source": "KONTAN",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeFVJanp0MWh4SXJwMkJGR3VOMlMwU25zYU9BRTRZcGJJbHV0R01nWHFYdUoxQUJHbVNsWUUwZEUyc2N4cFJUTXdCSGJxdjBzMmJyVmEwc3pjTVE5TlRCS2JWNldna0ZQbmpzUUFHS3RWUVdSNEV4NEtTZTB6TUxZejFJdkk1R3M?oc=5",
-   "published": "2026-12-16T21:15:59.000Z",
-   "cat": "fed",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Perang Masa Depan Sudah Dimulai, Ridal, Drone, Robot, Dan AI Ubah Wajah Peperangan",
-   "source": "Media Suara Mabes",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVFlPbnNKM1JYekktRVI2dVVrclgzY3E1NHNtSTBSbzBnaDA5WHVWTV9kLVZ0THhmN0VVOUx0QmFmT0FPRTRlZFRkY0N4RzdybXExbkh4NjM1RDVIWGc0UkRtWDF1VGJYMnM5Mk9Hb0JodUo2YXEzRWcwb243M2xYYjhUWkJDX0VkVG8zb0NFY0pFODRUNDFjNzgxZnF0QlVid3NZeVNLanRObDZkWUtjajBhdw?oc=5",
-   "published": "2026-12-16T21:14:56.000Z",
-   "cat": "perang",
-   "lang": "id",
-   "impact": 1
-  },
-  {
-   "title": "Harga emas dunia turun sebesar $90 per ons akibat penguatan dolar AS.",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmNGOGFyNy12WENWSkh3dlRuSWllMEllc2RTUlA0WUwwMlc4MVpSOXM3Tms1Ym0zWUZ6QWE1eGtsdE1lcmxhWkdKM25aUXQxU3ZzMGFiZDdiT3FfOVFWc09saE1CaEVIMml0OVFRNGk5UWJURVNsNndhNWlneTBIbWItemRsd3dEdnc?oc=5",
-   "published": "2026-12-16T21:11:57.000Z",
-   "cat": "emas",
-   "lang": "id",
-   "impact": -1
-  },
-  {
-   "title": "Trump Dan Xi Bahas Kerja Sama Cip, AI, Dan Gencatan Tarif Di G20",
-   "source": "gadget.qoo10.co.id",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjdOckI5cjVaTHk2a1VYazZVS2NiRWVUOTJ2dlBLUkN6ZlEzdGRHdjZuekE2Vjh5UzNqdGh1VHgwQlU2ajJKZlgyNC1BNE84Z244WnVFS1o4Nl81VUpGWk1nU0docTg5anNQR3NLTG1yWFZBUVlJOS1JaURveWhoSDF0cFV5OVdWVWxVTTMxWTBTY3Y2STFrXw?oc=5",
-   "published": "2026-12-16T21:05:43.000Z",
-   "cat": "tarif",
-   "lang": "id",
-   "impact": 1
-  },
-  {
-   "title": "Mega-Cap Chipmakers Push US Equity Indexes Higher Amid Rising Treasury Yields, Surging Dollar",
-   "source": "marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRTZlbUo4WWlhRkt0dVJCNXdMSUJZaG1OTlpCOVBtSXg0NERieUg2SDh6Y21vWk1TT2t6WkhXRi1Xb3NnWlUyMk9RTlFOMWpBajExTG1vbXhpU1RQUlBkM2VWNXdmaDU2eTZPOFlGU1hmUXJVdlF1VTlPcVFqTU1LZy1MVDdhaUdobXJRSWFPTWs3dkpVTnlabVAyWk9wbmVFZlN2eW9NS1N0TUlLSE9fSDdKZk1Vd3h2eEVfdGlvVFlJdUJ0SFQ0b0VBZ0NDanhfeW43VEtlN2x2ZDN1dkE?oc=5",
-   "published": "2026-12-16T20:56:23.000Z",
-   "cat": "dolar",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Gold Rate Today in India, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-   "source": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-   "published": "2026-12-16T20:54:41.000Z",
-   "cat": "emas",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Only Trump’s tariffs can save these jobs",
-   "source": "Washington Times",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iMWFtWlBMdjlNQVRlRExhdkhXWDYzQXVSQTJCYWUzVkQ5UEttRUxUM25XUHliMUhfQWpVTlhTRFhWSFFLY1k3RTRhQWc0Rml0Zm1Sbnd2LWktQjh2eU1JbklUZUtiMlBKNkYzZ0NVRjJBTlVEV2Z6dDFwMTJjTkk?oc=5",
-   "published": "2026-12-16T20:49:46.000Z",
-   "cat": "tarif",
-   "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "As Milei eyes 2027 elections, Argentina’s economy sputters",
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb2hsMkJ1TzBpbGZ2QmY5dmpVbkYzQmE4Uy1OR3BHWG1mSW5JNmNuQkZNSDhlSkhGWmJGel96T2dQcFUwS1NRNE1IdlFtMjVFMHkzWmNueUhWYWZ5d2NuTll4bkZhYjl1UlNaQTVIaF90T1FHRjgweW9xV2lzN2lVUk82Y3diZzZ6SW5UeHJXWXRBNExjbzQyX0g1VQ?oc=5",
-   "published": "2026-12-16T20:46:51.000Z",
-   "cat": "krisis",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Federal Reserve raises interest rates in unanimous decision",
-   "source": "Daily Mail",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVZCRUZtaHhJR1hGVGFYaFQ2UmtYNUtPY1hvVUVHZU1wUXdtRU9MZlVQNjh3X0xScVlQdlJpR0l1Q2RuendIWjZhSXdCM1VGTUFLdDd4VGZzU0k2VUhQd3hvTUtSbTNUbDZmSWoxZlFhZ29sZG5kbWw0RFkzTVRZNUtIV2hRbXV3cmdJcXhaWU8yUm5WZnJyMTZ1NFZlMkJsdlVkeTB3?oc=5",
-   "published": "2026-12-16T20:40:28.000Z",
-   "cat": "fed",
-   "lang": "en",
-   "impact": -1
-  },
-  {
-   "title": "Tingkat Pengangguran Australia Diprakirakan Bertahan di Level Tertinggi Lima Tahun sebesar 4,9% pada November",
-   "source": "www.fxstreet-id.com",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVFlRbjZFVWNIdTRwZFVaaGJaV0JnbmVmaEV3dDdudXJJUGNsVEw1NU9ldTY1TzRwUWRyaHpDa0dNR2lzQ2lTSzBEMmF3dFp1SEl5QmR2ZWVTZ0FmamRKZFUtUVZUZnRLYldXRThNcURlYnVCU0hsTHdUc25telJDN3JMWFlKWVZZc2dqbUFlblBCNlVtM3Body1HSk1ybkVUWmNaMF9vbmNEQWgyNmNDb2lzWW9SZDA4YThJMkJGWHVPZlREUGcwZUptMWhaYUZ2a0taV3ZadGtPY3JMMUYxMTJ5clFxc29pV0E?oc=5",
-   "published": "2026-12-16T20:30:30.000Z",
-   "cat": "fed",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "ODU report: Virginia’s economic growth expected to slow in 2026 as inflation, interest rates set to rise early 2027",
-   "source": "13newsnow.com",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPT0lwRE8wd1VHNjZtcjAxOHMtX3NZVDBWMmV4MS1VbnJXYXRUQWwwUnFzQXZUYk5xWmFUX0FBOGM2NDJ5VS1hOWxVV3NhTHdmU0NpYjhiaDJINDVqREV4SGVzM1U2M0w0Zm5fS2RrQ2dVdEhBN01kTW9yNXA3cDBxbG5YVW9KNElSRmtxYXF1ZEE5Zzdaa3dFRHhrQjUybV95YlNOVzlKREhDWE1PMEE2SlJfZjZRWW5QdlZzbEg4NUk2ZlZUbENNZkF1VG5xbTJrZko0dDZlRmNqNVFEb2VnVVRac1VjYWR3ejBmcGV4OEVIbGJqWm4wSHlSOFFpZW9WRDV5SjlfSk5zTG9jdXBIM2IyMXRyR2hLOGc?oc=5",
-   "published": "2026-12-16T20:29:00.000Z",
-   "cat": "krisis",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "U.S. Dollar Index Today – Dec. 16, 2026, 3 PM ET",
-   "source": "STL.News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vZ21ZMHhsOHM1T0dsNy1TbmZfQm1OdzNPV2cyUEZ4Mjh6RkxWeWFIemgzajJJbkF2RVVzVHpzWkhzV3MwUFJBVkVUNXNtaWJIazdXOENBN19ibkg4MVlUVkN0ZU93RmxGTUVPaDRONUZfSWxTLW9J?oc=5",
-   "published": "2026-12-16T20:07:08.000Z",
-   "cat": "dolar",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Pada malam tanggal 16 Desember, harga emas anjlok tajam karena USD mencapai level tertinggi dalam 21 bulan.",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmhreTJwVVIwR3FxeVkyQ2pwRTZuS3FickhRWGw0Tm9yRVZYd1JrUktRTzBBTi1WSjlHcFI3MXA1aEQ4OHh0eTQ0RVZRWWVoQnJldmhtQmpWYWZGTDE5SFBqT1gyd2xPMUYzSHNISVRpZndfQWdHdTRzdEZnMmg1OEsxa1d5NkJYc2c?oc=5",
-   "published": "2026-12-16T20:06:15.000Z",
-   "cat": "emas",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Serang Pasukan Penjaga Perdamaian PBB di Suriah Tewaskan 2 Prajurit, Israel: Tak Sengaja!",
-   "source": "iNews.ID",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm9XYUhZNGk5VmxnQjgwN2RUWEFsektaVjVYd2pkREhiTUpUUGlZUE1jTTNhUzE5RllEbEVSNmFBMDFNQzBhbmVqQXBIN0ZBZGFIY1p3NE91aU5nZ0RZOUJpT21XMWpJZFRCamZEeldrYmQ4M0k5MWpENFpzU0dDVnBwMWlBOGRJMnpZd1pTWU1vRWZKMEMzSG94bHlBTG5PTjVXUk84MktfWjl6eF9JQUhnQmo3SGdDX3FPeXJ1UVBBOUZm0gHKAUFVX3lxTFByZUNLMmxxZnZ1QVhZVnV5aDlDRzc4MEFHQmlIMEJoaEpVcmtKOXZDYWtEd3FPRVpvWXBqSUQzdE1rMmhYemVzdVljM0dVUVpyd2ZjbWxUbHkxRDFxT0NsTGt4M3hEakE5VWJMOHpNMVV4ZFBlUlM5eFR2WEUwcm1tVnNYanpNXy1aNDhpWUp5cWVwXzRQVXZiQ3Njc3J0WVJ0ZkduYWlhaFk3ZnliVDBjNlNLdDl2UE1vS0lOallrbC1hMmFxWTFiUmc?oc=5",
-   "published": "2026-12-16T20:05:00.000Z",
-   "cat": "perang",
-   "lang": "id",
-   "impact": -1
-  },
-  {
-   "title": "Somalia, seven other countries call for de-escalation of military conflict in Sudan",
-   "source": "Hiiraan Online",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZHFycTROTk02NmI3Y2hLSGJVSVRUQWpHTklGVzlXd19xOEZEd3JIeGM4V25EQTRXNnNfakJYMDlVLVl6U2d3Tjc0OHRoSEFabW40amt0ME96TFFtN1hDb2hEdk42Y1I0ei12eXl3WXlPVDNkMjhpN1ZBSmdPYUt6aG9sanB5Y3R0bGxkVDktazJ0Q1NKWnNQUTFBamUzOU9mbDZSSXE1Q29zeTlVM3hiTkN0NlFqLV9NelFidzRnSHNoYk9zZUhVeFRHUGFrcVYzTGc?oc=5",
-   "published": "2026-12-16T20:03:24.000Z",
-   "cat": "perang",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Scott Bessent Hopes the Fed Doesn't Overtighten",
-   "source": "Newsmax",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdmZuSFhvVVQ1NWVYUzRkY0pEOFZuNHNKM2pPd0c0Y29YbmhXNlZSR0RNWXZ6cFNrRWU2cF95SWF4ZlBfeE9aVWZuVTIwVWY0TDB2aE85MXhmUERKWWd0LU05dVZLUTJ1c1Jxbk5zY2NSeGp6UnNLRkFhN0VHY2xoWHp0VEo3M3gzNjk4WHE0UDRtREdqbVVjdXB6dVFIMGZ1V2d1ZzU4cE5panl6M2Q0Qk9rczdqTWZDR05NcHpn?oc=5",
-   "published": "2026-12-16T19:57:08.000Z",
-   "cat": "fed",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Imbal hasil Kanada naik seiring meningkatnya ekspektasi kenaikan suku bunga Fed",
-   "source": "Investing.com Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRDBaanZSV3VTa0wtV1BKVGtUWlNXdDVzd3dzVzVmbTRiZFljMWxQblRJNHhwNU9DNDBNOENEemt0RmhiZ2NNcWRrVXNDWkNEc3p2V2NvdFZDdW1aNkhYaFcwZ0lueWlsczJTOElpY3dwWS1DMk9vRFVQZ0RqUnRuN1ZnQ1hkQVFiSFNQX195ek9fZlhQbzlUS1ljZzBVWU5RQWNqaWdMbWtONU5qcWY3OGt6TXM0bWduSEtVLWgxNzk2clR6cjlvbEhycHd0NVhw?oc=5",
-   "published": "2026-12-16T19:43:12.000Z",
-   "cat": "fed",
-   "lang": "id",
-   "impact": -1
-  },
-  {
-   "title": "AI boom could trigger financial crisis, warns Fed rate-setter",
-   "source": "The Telegraph",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkhodnYxMWxUVDJ3S0h1WXd3dTNWTXNVVjN0eXN3TURrTXg1ajhIQ2w5c3NSa1pReFBBZDJ5VnEyUndFekIySjZrS3NVODVYMTN5dUgzLUJQeTBiWllZUmtHalo2SE5WS0RHNENqUkZwOUMzRW4xQUlpMmhjeUtvRUlmVEp0TTVGLVFfX1lwV2N3VnFGOUxGa1J5NHZyd0xBNzY5Y3hlWld2bTFz?oc=5",
-   "published": "2026-12-16T19:34:00.000Z",
-   "cat": "krisis",
-   "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "US, Vietnam sign trade deal that includes planes and end to tariffs",
-   "source": "1News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnNnSVp1WklMdDAyNmF4NGpINkVNaWRMTGpIUElZcG5EYTA5QlBZTUxQZWxmZUxqRjN5SlYzanJTMUJaTFhkUERBWlkwSk1xRlJqa25uM2RnTmpRcjFtR194aTF3V3F5ZXVCSl92U1hhWUVIRVVrTXRwcUhMNGpqQWlHaUNXZVd4bUFabm9UdEFwYWN6RFVqY0Y1RWdQMzcwandjYQ?oc=5",
-   "published": "2026-12-16T19:17:26.000Z",
-   "cat": "tarif",
-   "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "U.S. Approves $18 Million Investment in Cuban Gold Mine: Key Conditions Unveiled",
-   "source": "CubaHeadlines",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfNXhQQTJXYkx3REYyUENFMXgxS3ZQcV9aOERITlFfRHk3RERsQm5fd1hDWVc1RFo0aTEzUkhxVXN1S3puRXJlLW1pZmxpLWoxYkR0TjZzbm8?oc=5",
-   "published": "2026-12-16T19:05:21.000Z",
+   "title": "Invictus keeps Cabora Bassa faith as Mukuyu takes priority",
+   "source": "Herald.co.zw",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObFZmYzNuWGlheVJ6NGhuVm9fV2M0N2tQYVQzWmw3ZzByQmRZd0ZKOEdMbzItMkVWZS1rMFdRNW02Ykh2d2FXMFVUVWc4S0pSdGlUODBLdDRJVGN4NXJLakk4TkJjTklIdE5jTGhhU1ozcW9nZ3VUcS1EMnpCVTJnV01Ubm9VbXZzOFdLSnNfT2l3bEk2SEMw?oc=5",
+   "published": "2026-12-16T22:02:14.000Z",
    "cat": "pasokan",
    "lang": "en",
    "impact": 0
   },
   {
-   "title": "U.S. Dollar Index Today – Dec. 16, 2026, 2 PM ET",
-   "source": "STL.News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02TnVwREtzekVfenFoY0t5MTRLM1hFZHBULVpjRkpOX3NHY3dReklXZEJ6a0dBdnNLbmxrQkZ0WmxCS2VxWno4Tnl1cDc3MV94TDNhZk9TLU9qZ21LbkJzcHAtc1JTTDFBbmxkV3ZCQkhUaVQ1V3NJ?oc=5",
-   "published": "2026-12-16T19:05:03.000Z",
-   "cat": "dolar",
+   "title": "Kekayaan Jensen Huang Anjlok Rp1.882 Triliun usai Saham Nvidia Rontok 50 Persen",
+   "source": "iNews.ID",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1NKeWNFUzF5T01TbG5wLWVkT3FWVkJtenREcUlGbmQ0dC03WC0yR1dyQURPWXo2SDctRkM2UEI2MHVDU3dON1Z1Y2lobFpJVEk4OVYyNlJaTXFSVGtUMWpaWV9nSmI5QVFORjZpV1pObUV0SExxMUs0VkRpeU91TnhaYldzaTF0MWVTRlM2SkJaZ1haZ0FJeG5WUF9LRF9fZ3ZhSnk1NVdPcFVqa0tZR1pCemRlQmotX3fSAb8BQVVfeXFMTTA5MjZUTkQ3dS16TVNCZ00yakUwTXdkSHY0Ui1ZS3ZoWkw2Ny1weWJuZ2xBT2xCdlhaLXMzYmNaY2N2b05aQ1BtcVFXYmsxdHFPTE9ZSFlXSXlmMTJqWU92TEc0d0MzbWxQVU9TVk1DUTg5UlM2eU1GYV9XUGJXNVRwLVFGZWpiZ2pUdlBMcFpaLUZvSDNNbWM3SDAtZ2NSNnVIOUhOMzE0Ni1uQVBlSHVBY3hJeUpOUjBPMUx4d3c?oc=5",
+   "published": "2026-12-16T21:15:00.000Z",
+   "cat": "krisis",
+   "lang": "id",
+   "impact": 0
+  },
+  {
+   "title": "What Australia’s Gold Sale Tells Us About Central Bank Demand",
+   "source": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNVZaX1F6a3lYZXhDWk9PeGxOTndaWEp3WGs0UmV1VUg0YW1HUThRYXloZFRRTUowbkF3dUsyTGRydVlHVXJ5czlXMVptY1BvOU9IdUdKZTgyNGZidTdOUTdZM3BLZFhjLTVOODBYN0NySG96bUFMZGYtRElqWHFPdDFvRWR4TjBPeDVJSWR5VHVheWZDUW9hN2NSRS1nbnRzMlFnZU42OVA?oc=5",
+   "published": "2026-12-16T20:07:09.000Z",
+   "cat": "bank",
    "lang": "en",
    "impact": 0
   },
   {
-   "title": "Crude oil hits 4-month low despite West Asia tensions: What falling prices mean for India’s economy, inflation and rupee",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZ0U1ZkNhR2VaLWFjMlV6U1pJOWkwTnZQU2lOejBaUTBGRXg1ZTBkT1hYaS14NmppcVVDQ2RncnRxQmNpb0UtcFh5RThQS3J5YmRDVUlfYnV2Zm15VHJrdkFRS3Y1UHRzMVFYTU5sVmlxdXppaDFXSFBoYlExU2JtNDltdlhWY1QyMk9VWkRKczRma1EyS3dfd0tmekJNTW83QllWSjRyX3BkdjMyOHZMaVBzYmpRclViaUUyMnNqV0x4c1pENUtSbk9NSFR6SmExTU1sdGwwSXNiQ0xXZ00ycGd6dGNVWWQzM2FjRFZ5d3VKSWlHY0hFYTZaYlNIWkdVeElfTNIBigJBVV95cUxNamZSTUJGWE9hQzlXVldZbE1JVTMxelRJdnJueGZENHRDbTU0dlppVVdjU09wWENuaWdMTFdOV01xbVQxcE91VlpkRUdFR3NYUTZacFlSUjgtNFRXY1l3ZGtpV3hRS0RSMGVyYUpMMWFvOXZJcm1ZZExPRXFUYU5iVklPTm9Xb3huS0t3Y0VlMElPaUN0b2tUb2FmSXN0c1loSGcyREtjakt4T3ZnX3ZwYkcwTHNvOThrdE9Vc3VKNGRLYUV2NzBfMDlLUEo5TWZLel93QVdJb0hIZk9hQktIUTBTWjBuNWN3c3pjTEYtOFBTZThnVXJua3ZmY1MtQlJSU1ZhY1V4bHZLZw?oc=5",
-   "published": "2026-12-16T18:49:16.000Z",
-   "cat": "krisis",
+   "title": "Who shows up when you need care?",
+   "source": "FlamboroughToday.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0g4d1I5WVZMR2J2amgwXzRrbGRTZkpNRHRPcC0wTnpJVmNnb242T0p6Z2ZqWDhScWFMREl3ekpHSDltMG10UzZoczJROXBYZ1ZTb21jRUREZFVnbXpOazJhNlh3MGNHc0NjMHByOUlSaEplNVQzNEhkbVNyR3R2TURCTm5VdVR5QjdOOTY1X1EtWmNsVzN1am1fXzM1R1VIdm4tY1FuWWY?oc=5",
+   "published": "2026-12-16T18:57:06.000Z",
+   "cat": "pasokan",
    "lang": "en",
-   "impact": 1
-  },
-  {
-   "title": "Even Robot Dinosaurs Are Swept Up in Lawsuits Over Tariff Refunds",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck9BTHNLSEFCdk9UU0RqLVdrZGZIX2tFaFdnSVk0U3JKU25uTWxyNF9aQy1xaGtZTU9udXdNdmJZaTdZMnFOQWtha1J2UzBGQ1FudW9wamZaazNKbC11Q0dpSmJvVXNKLUFILWlWOVNSUHd4d0szYUw5MHhIWTNob0FFSzdPQ0JxVmxrcnBBQmxZNGNPcmZJc0luTC04Ym9ReG9uWnlOQkt5YXRsMi1CSmYzTWc5cDM1LXZocnYwOWYzdWM3cWdHWA?oc=5",
-   "published": "2026-12-16T18:40:38.000Z",
-   "cat": "tarif",
-   "lang": "en",
-   "impact": 1
+   "impact": 0
   },
   {
    "title": "RBA Gold Sale: What the 10% Reserve Target Means for Central Bank Demand",
@@ -605,31 +794,13 @@
    "impact": 0
   },
   {
-   "title": "U.S. Dollar Index Today – Dec. 16, 2026, 1 PM ET",
-   "source": "STL.News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QSWN2YUdJajFuSll1NXZhemlTbEczZEFSU0E2VHdoMGZfNHZfY1VSaGhlWnVpbWlYVF9OQ01rZW94TjB3ejE5dEtxZGxHMWFYT2p6WnRldGRmQkV0MGdQUFdyNDlXWHQ1RWFRYnluUlZaWENvN2FJ?oc=5",
-   "published": "2026-12-16T18:05:35.000Z",
-   "cat": "dolar",
+   "title": "The U.S. opens the door to an investment of 18 million dollars in a gold mine in Cuba: these are the conditions",
+   "source": "CiberCuba",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2ctY09ERlZBMWItTTN3MTBDUXNPYW1sWDQ1VVFscHZkVjh3TTRQbzRaN251aUFMMmxoekZVMzBjaDR6cVYwR2hTNmg3Y2RkSXdSdmRkeGNLWFNqYmp3M3ZqSnMwZXpQM3VhU0ZNYWZOb1diR3pEdnhPV20wbEUwY0E1ZlcxQWROdG1lMDB3OXhsY0VpX1FSQnF2YXhQTXg3VlA2ZG1KVHV4QlVpTm1aYkMwOXRfeklBQUdwZnFKNG5VQQ?oc=5",
+   "published": "2026-12-16T17:58:56.000Z",
+   "cat": "pasokan",
    "lang": "en",
    "impact": 0
-  },
-  {
-   "title": "Treasury Yields and Lending Risks Drive Mortgage Interest Rates",
-   "source": "Legis1",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwRGN5ZXprLVl1UjN2RzBJYUd1c09DUngyQkVoTWtPZlhDeG9oTmRHWS1jMjlFZDhpUHFlMTBId2xydWI4WWtnOVdweXg3VnRSTW1EeFg5Z1ZvMkZ2UjdvN1VIdVk3Wk5qNWhRT1BQRVo1TjVYazZLSmdJU3pqUQ?oc=5",
-   "published": "2026-12-16T17:52:21.000Z",
-   "cat": "dolar",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "French economy set to grow at year's end after recession",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUm9DamdIWUR2NnF3RlNFeHI4VHA2bmtkOGF4R09fQngtMFZpS1NVcUozbUFsWHgtNFhiQjFyZFVQSWEyaEQxdVpTSmVYN3o4UG1pMFFxOHE4ei1uZEVKQ3QyOGdScXQyakFNYkR0aXRHWW1wV3p1V2dJc201TF94ZjliN3RBa2F1bF9hZE13LU5odW1waDVfQUFuRmZ4RmN1NjJ6WS0ySVFSbm05V3UxM2YwakE0VlNKRjZCMFZIanlaSjF0WDFlSDdSVnBneFhaVTdMRXlmeDQ?oc=5",
-   "published": "2026-12-16T17:43:28.000Z",
-   "cat": "krisis",
-   "lang": "en",
-   "impact": 1
   },
   {
    "title": "A Real Miner Drives You Deep Inside This Colorado Gold Mine, Then The Kids Pan For Gold",
@@ -641,40 +812,13 @@
    "impact": 0
   },
   {
-   "title": "Chile Taps ‘Chicago Boy’ Fontaine for Central Bank Board",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVp1NmMyWFYybU1LUWRRcWdQYl9GczlneGI0ZGRVVS14bFNlUmxTbUx3NXJ1aENDMHpXa0ZrQkVrUTh1N3ROMVR3SFgtZ3NMZDk1MU9qNndzMURFWWg5QmhSZ0hUMDZiZlJ2RS1RY2d0RE9Gb3ZDSEZia2pMNkxfcC1OeTV1TjJITHlkUTlhRnRJbjZVVkJvUFFPRHNsRU83R21EdDBYVG85YUEwdlM5eEVrV0pCQQ?oc=5",
-   "published": "2026-12-16T17:14:07.000Z",
-   "cat": "krisis",
+   "title": "Countries With the Largest Gold Reserves: Why Gold Remains Important to the Global Economy",
+   "source": "LiveChennai",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5cXpnSFlUb0g4dHlNcTViYWRMVGZyZ216U3VFNHBqenJLbmJjY2l2UHZWbzFEdjRmaXpucXJqMnA0QzJhcXJhSzFkeVRvZ0JOdWFIS2o1SUZVdm8yQ3NOWFhuUm1CMlFzY1ZoY2NWYUw0Vk1ydUptNFlR?oc=5",
+   "published": "2026-12-16T17:34:46.000Z",
+   "cat": "bank",
    "lang": "en",
    "impact": 0
-  },
-  {
-   "title": "Fed’s Michelle Bowman flags inflation risks, warns of AI linked financial vulnerabilities",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPelpYQnRYSXhQOFdlZnRjREhmWm5kZ01Jc1ROSXQzN1pfbUw3dUxsNU1Yc3kzbDU4dm1RdTlHS2xzV0FwelJfbW01emo2WjNoYldRSF9PTUdieno2cC10Mk9sZTVpbXc0eVY2ZWdSWDNYLVFzaFh3Q3dDYXJmSmtEQlpvOFEtRm1BYjY1bWFNVkdMQktIMVJaeDIwVEp0OEx1N1dWYnNoa01HWm10VWhqLVBkelhLOU5UWi1VYkF2SW9mdjRXTlA1SUM3LU54UlUzcEVOQnNqR05EczVCUTZtMG1IVmxoeFF6REptaG53cHI1VjdYWDlJemJsQXnSAYICQVVfeXFMT2RSSlRYVHNnUDBrX3pjTEstaWI2VWt0T1o0clc2WTFFRGlOS19xbEdkRXlCck9HNy1fZkFLTEZickdtRWZCTV9OZk9TTzR1LVNESU4taUpXX3pZd0ZiVWpKcTl2T0p6X0FUTEtXa3ZDU05qdW9EMHVsdy15OGdaZHMya1U4YXpsQWNoeTVYREpLTTI0aXZXWTRFNE1WbDR1ajNLUl9UVGo2c29EaGRaTUI1Rk9PWm1Ec2JPdGV4X2hTQmhva09qemNPUXU1TktGZmFjMnNmTHkzNWhQZl9Fbk9OLTdHSUtQU3ROUmRMNlBDUTdwSTl2REJROXU0dkJhRjl3?oc=5",
-   "published": "2026-12-16T17:12:05.000Z",
-   "cat": "krisis",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Can the Islamic Republic survive the collapse of Iran’s economy?",
-   "source": "The Jerusalem Post",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SVFgyejNxOGRwdEFoUDZpajliS3ZEVE5fYlN5MnhFRGRhZm16c19NZ3g1NEZzZklGSFFaNFVqeUJaRlNqbTVfMnlsMzNhNFQ0UlhWN0gyVTFhcXZBLXBhekQ2WEpjbjZHM2c?oc=5",
-   "published": "2026-12-16T16:52:23.000Z",
-   "cat": "krisis",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
-   "published": "2026-12-16T16:48:36.000Z",
-   "cat": "krisis",
-   "lang": "en",
-   "impact": -1
   },
   {
    "title": "Bank Sentral Australia Jual 36 Ton Cadangan Emas demi Likuiditas",
@@ -683,15 +827,6 @@
    "published": "2026-12-16T16:34:00.000Z",
    "cat": "bank",
    "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "What Australia’s gold sale tells us about central bank demand",
-   "source": "ING Think",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnRIbXVDWmM3V3dLWDgtV2dlWkVQbl9qVktBYXc4bzhGSUdzbWdkUXB2Z3g4SW1VY1RzbFhxd0ZCbFFEVUZHTzktTF9sUHk1WUxtV1N4T1o5cmx2dU0zeWZ5Uy03M3hXSUJ3MlpWbU1lQTJ5MUVPNG5rbXg2QnVoTkhoSzVJT1AwQ211c0VHZG55VlVSb3E4?oc=5",
-   "published": "2026-12-16T16:15:31.000Z",
-   "cat": "bank",
-   "lang": "en",
    "impact": 0
   },
   {
@@ -704,19 +839,10 @@
    "impact": 0
   },
   {
-   "title": "Kosovo's c-bank intl reserves inch down at end-Nov",
-   "source": "SeeNews",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcGxacmFwdXYzVmg5LThhMU9kQzFaME16SzZwNTZCUmFxTDV0bEc1cG1fTHhldy1SbFVqelRNVTRqN3RBUDg5Zm0ta1BlYllWanBpX0hGU2hmVDFWRTBKZUhRR1U0MDEwbEdUY1owQ0tiNGQ1cTB6SEM5b2ktQk9aUDRqQmxDTWtxamc?oc=5",
-   "published": "2026-12-16T15:22:28.000Z",
-   "cat": "bank",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Australia Sells Gold as South Korea Resumes Buying After 13 Years",
-   "source": "Investing News Network",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyNlhYZ1BDWFhISzVOUDdQcHU0dDVtMWJfMzlMTnJ3a25WZ3ByNDFaMDZxUFV6YXdZZW5Ld3drdTE4eGJnMFVZdkduYXJLV0Yza0lsLXpGNU15UVRzemRBMEoxNTd5WEdj?oc=5",
-   "published": "2026-12-16T14:38:00.000Z",
+   "title": "Why Australia Sold 36 Tonnes of Gold After Nearly 30 Years",
+   "source": "InvestingHaven",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ2FsaGN4Zm0ydHh0cTZSLWtQNDBxdTQ2NHQwVFB5NFFhbWF1c2tVQVpMd25MWGszOTh1MlVibnVxVVpwQ0hNZXU3Q2paNjNwM2daRjBfX3FONzBKNmZFRTFDdGdLcGZBZUpCYkY4ek1va3JDVC1MY00xangyZXdwalJYM0FhOV9Iem5mRmd2YUZRM1dGQTMycWlmbENzdXVkYVlZR3FWQWRyRGpSdUIzcm5oVjJsWHBYY3BpMXVSeW9aZFVfLWpmd3o5Y0pDQTk0dkVhOUdXWVZwX0tWTFNGc3YzX0lOUVhwTzVOQw?oc=5",
+   "published": "2026-12-16T15:53:22.000Z",
    "cat": "bank",
    "lang": "en",
    "impact": 0
@@ -731,136 +857,10 @@
    "impact": 0
   },
   {
-   "title": "How many more rate hikes can gold withstand? Behind central banks’ gold sales may lie another layer of value.",
-   "source": "富途牛牛",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXJjeFlMbVg3LWZJRVVaNGIwTEd3OFduNTE5YXNRS2wwTFo4cGwzNVNVLUJaOEZ4SXFVaWtsOTlhZGNEOTFtUks3VmhqZEdZRENfajhHZXFUR1JaVmh3Z2xvZVVuNU9PNzdLTlIxb004alRqeHpmSXdfZGFXYlA0UW9XMjBPSkdyRXdwdFlGdXRwMXViVTBlTGZVMWgtQ0gtSFM4?oc=5",
-   "published": "2026-12-16T13:54:16.000Z",
-   "cat": "bank",
-   "lang": "en",
-   "impact": -1
-  },
-  {
    "title": "Uzbekistan ramps up mining at Muruntau, world’s largest gold mine",
    "source": "Kursiv Media Узбекистан",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oVWhiSF94R1hMTmI1Sktzcl9hWlhhWktWal9UUlJJaERZTTJOVTJYZE1TRFNlWG1vUkFsTjJRTUlKS1dvS2t1ZVNDQkIzRTVlS0dnc0NSeDk4dTlzR0trUllScVNPYXBJSVpibXEtTDZIQmF6Ync?oc=5",
    "published": "2026-12-16T13:40:54.000Z",
-   "cat": "pasokan",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "UBS says central bank gold selling risk stays limited after Australia and Kazakhstan sales",
-   "source": "PrimeXBT",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX04zX1hwUE5fUmhTd25yTC04dk5OdUw2aUJJSWphY3Z3Si1FNm5JN3RsSW13Wk8tYzZTVEJTM1dkQUd3aU5URHU5MTBWREZFTjVrNEdKVmE1d0VWbUZ4VVIxWjV1d1FvbTY3Qk1FY0VnbVZfdEE1NllpOE9XMzdOS21LaHlJb1dqUk4tZUdKazRfaE1YT0hnWmVIQW51SU5SLXJ1VUltQXNHUkU?oc=5",
-   "published": "2026-12-16T13:02:05.000Z",
-   "cat": "bank",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Are central banks about to turn net gold sellers? UBS answers",
-   "source": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMkJ3bWZwZ1ZiVXFpbGRnVjE5NWZQalFxOWpJQmhCZWlrd2hWeWh0dHRMdXFRUGZJVXdweU5KbEJKQWRhSWJDTnlNNWN4NnQyTzRPdFNpUlMtajNnRmhiR2ZkRFZlSXhmSndtSklyRTBLd19aSVR4U0hsdFFqQWVBdzNDbTNEOTRmVXJkRER3clNWUHUzYVpsczFaUmFzeEx5VGxhQWllLTRabWpTWW1jVjRaNk0xbm8?oc=5",
-   "published": "2026-12-16T12:49:40.000Z",
-   "cat": "bank",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Metalla Reports Côté Gold Mine Plan Extends Life to 2061",
-   "source": "StockTitan",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVZfd2syRDRJdlhmMjZfa1I0a1hvUW5JTmJpRjlHd2ZVSzdMVnBnaFlPcHRnYjE1SXllbnJvSlFTZklCNzZwc3FwTEtKS0d5SDd5R19vTGU4X2U4bThFOW9WZW85MmJNSXZQVWdYV1ZhYjJxLUtqcWRIOGNid1FTd2lyVnJoX1MzQmFfNmstLTdZeS16eTF0N2VHVTREZFlWUmVZQkxnbmg5TDI2OERWWE1TemU?oc=5",
-   "published": "2026-12-16T12:00:00.000Z",
-   "cat": "pasokan",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Polri Tetapkan 6 Tersangka Tambang Ilegal di Riau - Nasional",
-   "source": "Bloomberg Technoz",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkUwM0FIV19CdWZaSVdCMkJzdVRzVnJUWnNPWU1Talc5bUxRYjE0LTNzdnRMX1JPekdiWlNFcUF3ZGRfWWZNN19kd1Z6Zlc1VnVYT0NxT0thY19EYjU1WTNwSTdFNG1ma1pWcW5helROZGlQdVMwTkdRQ2hmWXRTaEJjM2tJbndjUVBfZVpfazZzN2c1WVViUWZFZEhiZHRsdFM0?oc=5",
-   "published": "2026-12-16T11:40:00.000Z",
-   "cat": "pasokan",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Why Australia’s Central Bank Just Sold Half Of Its Gold Reserves",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeG1WVURVZjYxakZ4SGdhQV9MS082RTl1d3FsT3NIX0pMY3FtdndRRnJGTUJBUWNUY2ctRnJWTl80SHFjdWtSMW5OMTluczVZUlpLa1g3SUozWkRkV0RlRFJNTTZxS2RFN0dOaGhkMkZxM3B4NmhydG9RTG84bDJ1S2FRRHVXV2xxRkJrblNYWmcySFgyQ0dUZ2ZhbHdpVlNiOERaWjZ0QU42dXI4VlNLZ3UwaU95MU9f?oc=5",
-   "published": "2026-12-16T11:34:02.000Z",
-   "cat": "bank",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "The Coming Dollar Squeeze Could Force Gold Sales. But Is a Gold Crash Really Inevitable?",
-   "source": "Vocal",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2RoUGF2ZFpKdnhscGhDUzZtRnVsaldCQ09sS0IzWmlpeTRBSS1LOXhzZ01YOFJOcVNvUDhMazdfcXNzcjdsU1RZXy1JSFFZcmxrU2hYN3hOdFVBNFB4M2dRSTFMbFJMcGlrWWU2anZ4RFdxdmw0VWhLUzYxaEhvYjB4b3FNbHd3MEtYUHJuS0ZiSmZTRE92dU5waTBsYU9iN0ZBMmdpZlBQa3N3NWtlbVZNNA?oc=5",
-   "published": "2026-12-16T11:30:15.000Z",
-   "cat": "bank",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Australia’s central bank sells 36 tonnes of gold for USD4.65 billion",
-   "source": "https://internationalfinance.com/",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTExsVE92dlUtUXIxdlIwcXM2OGw2am9tV1daTE1FT2U5NlNDczJqLW1rT1dHa3JoVWFpcms3OXZpTXNObzJ5NDhXUlpzRDRsUzg4d2E4cGhMRmpUMExRVUxwX05Rc2pfSUdtVjhyN1FmLUN1X3Y0SzQ4VTlIUFRwWER1VFh3SG0xTDRiY01KNHU0WlNRZDZOUXI4QjlnWEFFaDVINXJjamg2cTh3b0lsRA?oc=5",
-   "published": "2026-12-16T11:02:06.000Z",
-   "cat": "bank",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Cloudbreak Regulatory News. Live CDL RNS. Regulatory News Articles for Cloudbreak Discovery Plc Ord 0.1p",
-   "source": "London South East",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdVltTnVkVUFhdG5vUHQ3cGpVSmxOU01oV2JlWnczZHNhNE5nNmdrUlh2NFdZVDJ3SG5ld01wc2JQc3JiUFZRdUpTSzBlazJJeW9wbURxNUE4Nnhyb28wbW9IN3M4cWRzc3V3M055OVJSaGRJOWlXeHNDREtBVmZuczdrRUZheVVNWkdyWDhYeTBzdU94VGFZWTVrdVNyWXR1RWY0?oc=5",
-   "published": "2026-12-16T10:53:19.000Z",
-   "cat": "pasokan",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Thor Explorations (LSE:THX) Moves To Turn Douta Into Its Second Producing Gold Mine",
-   "source": "Kalkine Media",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGpHVUFhODJZX1l3UnZSelhrdUNJeGlBZHBjdW9sNFZsOVJNd29rR0tjZ0gwamhIN1hsbUVoOXo2V2JhMm5QTld6QVE4ZEdwY0o1WF8yNjZ1cndRRHh1VzRselB6SDhtclVKVnZXeGxhd1Q3ZG9CNzk2OGMybmg0VXNpVm5yWXZKQW9Sb1NHcHNQMngyR19iYVN5RWdRVkF5ODNnOHlaLVN4SGdNR3NFUXM5V1NYdWZySTRXVA?oc=5",
-   "published": "2026-12-16T10:28:00.000Z",
-   "cat": "pasokan",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Navoi Mining Perluas Tambang Emas Muruntau hingga 2030",
-   "source": "MediaKompeten",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUjQ3Um00N2l2YU1oVDdjV0VTZENJVTJqd2ZVUVJQNm9BeGpfNGJJbjF6cVplOVhEWXhVUE5mQWhFdzF6ZUkwaWZJRVUxcWlxcnhXNmFYVnZ3TnVVN2xxbUY4dHZNVENqNllsVWp1MktGRGJF?oc=5",
-   "published": "2026-12-16T10:15:19.000Z",
-   "cat": "pasokan",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "Tambang Emas Terbesar Dunia Siap Kerek Produksi 30% dalam 4 Tahun",
-   "source": "Bloomberg Technoz",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1V2WXlJUTJJdzBkdnctcVhhQUp2WEx5OTAxXzdYT2M4VHBPWVk0czk2ZjA3TlRxdXFfRVZwaFd0MzEtVlJpTFFBdmpXR2VpTzFhN2U1RVF2LXlCcTVKcm84UVl2b1hMTDRCWkJ3YVBnZDBBZzI2TDZuMmRoX1hnNXBQVmtOTXpiOTlfN2JVeDdVRmU5UUdzYXJFVEpWdkZPOTFyMFE3WWRKMmhDZGhwSlNQOWhLMFE?oc=5",
-   "published": "2026-12-16T10:10:00.000Z",
-   "cat": "pasokan",
-   "lang": "id",
-   "impact": 0
-  },
-  {
-   "title": "All remaining people evacuated from Pakistan mine after militant attack, memo says",
-   "source": "The Straits Times",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXRsd3U1T3RzaTFDakwzOVpfNnJYR083SklBZU1RaDZIMmxlUTRXY2l5Q1Z4U1ByN1FuazVyWWVzUjZ1U2xPZk83MnpzX3JCeWh0TzZsdUFmR2RiZEpVTXd0WGtrU29xdUZRSVJyRFM1MEtZaERjcE1KZDlSTWVDeGFudXc2dUw2R2tHQ1NUaTJMdlE5Vl9wcFRBUERBeDZSNGdyV1gzVGFuOXZVTFdxeURLYlNETXZPLUJMZ1lJdmhRUWZyc0xOajhCa0cxVVk?oc=5",
-   "published": "2026-12-16T10:08:00.000Z",
-   "cat": "pasokan",
-   "lang": "en",
-   "impact": 0
-  },
-  {
-   "title": "Invictus keeps Cabora Bassa faith as Mukuyu takes priority",
-   "source": "Herald.co.zw",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRThGYmVDY3RxTG9hemZaV0ZyWGNrVzJFVlJBTU43aEh2LTM3cmdOZ1pNQ2RXSEk4UU5SWGQ1RzU3YXNIZEZGczMwY0FZTDJxcDVOeGNucnpaRzJvUHBwU1YxZzdaTmhMWGN0RHZidGxUdlhVR1VPV1liVmdfQ2c0Zks5UWE3NWpzNHh6ejFMSGdCYTB4?oc=5",
-   "published": "2026-12-16T10:02:57.000Z",
    "cat": "pasokan",
    "lang": "en",
    "impact": 0
