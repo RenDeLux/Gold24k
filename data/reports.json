@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-18T08:24:23.043Z",
+ "updated": "2026-12-18T15:45:05.283Z",
  "items": [
+  {
+   "id": "2026-12-18-tokyo",
+   "date": "2026-12-18",
+   "session": "tokyo",
+   "code": "TYO",
+   "name": "Tokyo",
+   "end": "2026-12-18T09:00:00.000Z",
+   "pct": -0.704,
+   "close": 3672.29,
+   "title": {
+    "id": "Emas Melemah 0,70% di Sesi Tokyo; Sorotan pada Bank Sentral",
+    "en": "Gold Falls 0.70% in Tokyo Trading; Central Banks in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot turun 0,70% selama sesi Tokyo, dari US$3.698,32 menjadi US$3.672,29 per troy ons antara pukul 07.00 dan 16.00 WIB.",
+    "en": "Spot gold fell 0.70% during the Tokyo session, slipping from $3,698.32 to $3,672.29 an ounce between 07:00 and 16:00 WIB."
+   },
+   "generated": "2026-12-18T15:45:05.283Z"
+  },
   {
    "id": "2026-12-18-sydney",
    "date": "2026-12-18",
