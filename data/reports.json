@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-18T15:45:05.283Z",
+ "updated": "2026-12-18T20:30:25.723Z",
  "items": [
+  {
+   "id": "2026-12-18-london",
+   "date": "2026-12-18",
+   "session": "london",
+   "code": "LDN",
+   "name": "London",
+   "end": "2026-12-18T17:00:00.000Z",
+   "pct": -1.094,
+   "close": 3632.13,
+   "title": {
+    "id": "Emas Melemah 1,09% di Sesi London; Sorotan pada Dolar & Rupiah",
+    "en": "Gold Falls 1.09% in London Trading; Macro & Inflation in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot turun 1,09% selama sesi London, dari US$3.672,29 menjadi US$3.632,13 per troy ons antara pukul 15.00 dan 00.00 WIB.",
+    "en": "Spot gold fell 1.09% during the London session, slipping from $3,672.29 to $3,632.13 an ounce between 15:00 and 00:00 WIB."
+   },
+   "generated": "2026-12-18T20:30:25.723Z"
+  },
   {
    "id": "2026-12-18-tokyo",
    "date": "2026-12-18",
