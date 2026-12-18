@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-18T02:17:12.967Z",
+ "updated": "2026-12-18T08:24:23.043Z",
  "items": [
+  {
+   "id": "2026-12-18-sydney",
+   "date": "2026-12-18",
+   "session": "sydney",
+   "code": "SYD",
+   "name": "Sydney",
+   "end": "2026-12-18T07:00:00.000Z",
+   "pct": 0.094,
+   "close": 3698.32,
+   "title": {
+    "id": "Emas Stagnan di Sesi Sydney; Sorotan pada Tambang & Pasokan",
+    "en": "Gold Little Changed in Sydney Session; Macro & Inflation in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot relatif stagnan selama sesi Sydney, ditutup di US$3.698,32 per troy ons dibandingkan US$3.694,85 saat pembukaan (05.00–14.00 WIB).",
+    "en": "Spot gold was little changed during the Sydney session, ending at $3,698.32 an ounce versus $3,694.85 at the open (05:00–14:00 WIB)."
+   },
+   "generated": "2026-12-18T08:24:23.043Z"
+  },
   {
    "id": "2026-12-17-sydney",
    "date": "2026-12-17",
