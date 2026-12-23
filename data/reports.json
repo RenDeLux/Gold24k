@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-23T00:27:51.125Z",
+ "updated": "2026-12-23T07:13:03.987Z",
  "items": [
+  {
+   "id": "2026-12-23-sydney",
+   "date": "2026-12-23",
+   "session": "sydney",
+   "code": "SYD",
+   "name": "Sydney",
+   "end": "2026-12-23T07:00:00.000Z",
+   "pct": -0.12,
+   "close": 3595.75,
+   "title": {
+    "id": "Emas Turun Tipis di Sesi Sydney; Sorotan pada Geopolitik",
+    "en": "Gold Edges Lower in Sydney Session; Mining & Supply in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot turun 0,12% selama sesi Sydney, dari US$3.600,07 menjadi US$3.595,75 per troy ons antara pukul 05.00 dan 14.00 WIB.",
+    "en": "Spot gold fell 0.12% during the Sydney session, slipping from $3,600.07 to $3,595.75 an ounce between 05:00 and 14:00 WIB."
+   },
+   "generated": "2026-12-23T07:13:03.987Z"
+  },
   {
    "id": "2026-12-22-sydney",
    "date": "2026-12-22",
