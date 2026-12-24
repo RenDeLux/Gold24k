@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-23T20:39:46.099Z",
+ "updated": "2026-12-24T01:26:50.894Z",
  "items": [
+  {
+   "id": "2026-12-23-newyork",
+   "date": "2026-12-23",
+   "session": "newyork",
+   "code": "NYC",
+   "name": "New York",
+   "end": "2026-12-23T22:00:00.000Z",
+   "pct": 1.04,
+   "close": 3621.06,
+   "title": {
+    "id": "Emas Menguat 1,04% di Sesi New York; Sorotan pada Dolar & Rupiah",
+    "en": "Gold Climbs 1.04% in New York Trading; Central Banks in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot naik 1,04% selama sesi New York, dari US$3.583,80 menjadi US$3.621,06 per troy ons antara pukul 20.00 dan 05.00 WIB.",
+    "en": "Spot gold rose 1.04% during the New York session, climbing from $3,583.80 to $3,621.06 an ounce between 20:00 and 05:00 WIB."
+   },
+   "generated": "2026-12-24T01:26:50.894Z"
+  },
   {
    "id": "2026-12-23-tokyo",
    "date": "2026-12-23",
