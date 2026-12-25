@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-24T21:58:10.204Z",
+ "updated": "2026-12-25T02:33:06.022Z",
  "items": [
+  {
+   "id": "2026-12-24-newyork",
+   "date": "2026-12-24",
+   "session": "newyork",
+   "code": "NYC",
+   "name": "New York",
+   "end": "2026-12-24T22:00:00.000Z",
+   "pct": 0.084,
+   "close": 3636.99,
+   "title": {
+    "id": "Emas Stagnan di Sesi New York; Sorotan pada Tambang & Pasokan",
+    "en": "Gold Little Changed in New York Session; Central Banks in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot relatif stagnan selama sesi New York, ditutup di US$3.636,99 per troy ons dibandingkan US$3.633,95 saat pembukaan (20.00–05.00 WIB).",
+    "en": "Spot gold was little changed during the New York session, ending at $3,636.99 an ounce versus $3,633.95 at the open (20:00–05:00 WIB)."
+   },
+   "generated": "2026-12-25T02:33:06.022Z"
+  },
   {
    "id": "2026-12-24-london",
    "date": "2026-12-24",
