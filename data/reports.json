@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-28T06:22:56.688Z",
+ "updated": "2026-12-28T17:45:39.558Z",
  "items": [
+  {
+   "id": "2026-12-28-tokyo",
+   "date": "2026-12-28",
+   "session": "tokyo",
+   "code": "TYO",
+   "name": "Tokyo",
+   "end": "2026-12-28T09:00:00.000Z",
+   "pct": -0.787,
+   "close": 3607.09,
+   "title": {
+    "id": "Emas Melemah 0,79% di Sesi Tokyo",
+    "en": "Gold Falls 0.79% in Tokyo Trading"
+   },
+   "lede": {
+    "id": "Harga emas spot turun 0,79% selama sesi Tokyo, dari US$3.635,69 menjadi US$3.607,09 per troy ons antara pukul 07.00 dan 16.00 WIB.",
+    "en": "Spot gold fell 0.79% during the Tokyo session, slipping from $3,635.69 to $3,607.09 an ounce between 07:00 and 16:00 WIB."
+   },
+   "generated": "2026-12-28T17:45:39.558Z"
+  },
+  {
+   "id": "2026-12-28-sydney",
+   "date": "2026-12-28",
+   "session": "sydney",
+   "code": "SYD",
+   "name": "Sydney",
+   "end": "2026-12-28T07:00:00.000Z",
+   "pct": -0.787,
+   "close": 3607.09,
+   "title": {
+    "id": "Emas Melemah 0,79% di Sesi Sydney",
+    "en": "Gold Falls 0.79% in Sydney Trading"
+   },
+   "lede": {
+    "id": "Harga emas spot turun 0,79% selama sesi Sydney, dari US$3.635,69 menjadi US$3.607,09 per troy ons antara pukul 05.00 dan 14.00 WIB.",
+    "en": "Spot gold fell 0.79% during the Sydney session, slipping from $3,635.69 to $3,607.09 an ounce between 05:00 and 14:00 WIB."
+   },
+   "generated": "2026-12-28T17:45:39.558Z"
+  },
   {
    "id": "2026-12-24-newyork",
    "date": "2026-12-24",
