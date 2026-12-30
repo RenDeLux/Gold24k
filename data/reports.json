@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-30T06:18:09.122Z",
+ "updated": "2026-12-30T15:04:51.819Z",
  "items": [
+  {
+   "id": "2026-12-30-sydney",
+   "date": "2026-12-30",
+   "session": "sydney",
+   "code": "SYD",
+   "name": "Sydney",
+   "end": "2026-12-30T07:00:00.000Z",
+   "pct": 0.681,
+   "close": 3566.52,
+   "title": {
+    "id": "Emas Menguat 0,68% di Sesi Sydney; Sorotan pada Tambang & Pasokan",
+    "en": "Gold Climbs 0.68% in Sydney Trading; Central Banks in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot naik 0,68% selama sesi Sydney, dari US$3.542,41 menjadi US$3.566,52 per troy ons antara pukul 05.00 dan 14.00 WIB.",
+    "en": "Spot gold rose 0.68% during the Sydney session, climbing from $3,542.41 to $3,566.52 an ounce between 05:00 and 14:00 WIB."
+   },
+   "generated": "2026-12-30T15:04:51.819Z"
+  },
   {
    "id": "2026-12-28-tokyo",
    "date": "2026-12-28",
