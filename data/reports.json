@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-30T21:20:34.017Z",
+ "updated": "2026-12-31T02:39:35.860Z",
  "items": [
+  {
+   "id": "2026-12-30-newyork",
+   "date": "2026-12-30",
+   "session": "newyork",
+   "code": "NYC",
+   "name": "New York",
+   "end": "2026-12-30T22:00:00.000Z",
+   "pct": -0.99,
+   "close": 3521.36,
+   "title": {
+    "id": "Emas Melemah 0,99% di Sesi New York; Sorotan pada Bank Sentral",
+    "en": "Gold Falls 0.99% in New York Trading; Central Banks in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot turun 0,99% selama sesi New York, dari US$3.556,57 menjadi US$3.521,36 per troy ons antara pukul 20.00 dan 05.00 WIB.",
+    "en": "Spot gold fell 0.99% during the New York session, slipping from $3,556.57 to $3,521.36 an ounce between 20:00 and 05:00 WIB."
+   },
+   "generated": "2026-12-31T02:39:35.860Z"
+  },
   {
    "id": "2026-12-30-sydney",
    "date": "2026-12-30",
