@@ -1,6 +1,25 @@
 {
- "updated": "2027-01-01T16:43:40.409Z",
+ "updated": "2027-01-01T22:43:47.689Z",
  "items": [
+  {
+   "id": "2027-01-01-london",
+   "date": "2027-01-01",
+   "session": "london",
+   "code": "LDN",
+   "name": "London",
+   "end": "2027-01-01T17:00:00.000Z",
+   "pct": 0,
+   "close": 3577.63,
+   "title": {
+    "id": "Emas Stagnan di Sesi London; Sorotan pada Dolar & Rupiah",
+    "en": "Gold Little Changed in London Session; Central Banks in Focus"
+   },
+   "lede": {
+    "id": "Harga emas spot relatif stagnan selama sesi London, ditutup di US$3.577,63 per troy ons dibandingkan US$3.577,63 saat pembukaan (15.00–00.00 WIB).",
+    "en": "Spot gold was little changed during the London session, ending at $3,577.63 an ounce versus $3,577.63 at the open (15:00–00:00 WIB)."
+   },
+   "generated": "2027-01-01T22:43:47.689Z"
+  },
   {
    "id": "2027-01-01-tokyo",
    "date": "2027-01-01",
